@@ -219,7 +219,7 @@ function initPortfolioFilter() {
   });
 }
 
-/* 8. Contact Form Handling (Direct Email via FormSubmit.co) */
+/* 8. Contact Form Handling (Direct Email via Cloudflare Worker /api/contact) */
 function initContactForm() {
   const form = document.getElementById('contact-form');
   const feedback = document.getElementById('form-feedback');
@@ -249,7 +249,7 @@ function initContactForm() {
     feedback.style.display = 'none';
 
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${targetEmail}`, {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -258,15 +258,14 @@ function initContactForm() {
         body: JSON.stringify({
           name,
           email,
-          _replyto: email,
-          _subject: `${subject} - ${name}`,
+          subject,
           message
         })
       });
 
       const result = await response.json().catch(() => ({}));
 
-      if (!response.ok || result.success === 'false' || result.success === false) {
+      if (!response.ok || !result.success) {
         const reason = result.message ? `${result.message} ` : 'Could not send automatically. ';
         const mailto = `mailto:${targetEmail}?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
         feedback.className = 'form-feedback error';
@@ -282,7 +281,7 @@ function initContactForm() {
     } catch (err) {
       const mailto = `mailto:${targetEmail}?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
       feedback.className = 'form-feedback error';
-      feedback.innerHTML = `Could not send automatically. <a href="${mailto}" style="color:inherit;text-decoration:underline;">Click here to send via your email app</a>.`;
+      feedback.innerHTML = `Could not reach server. <a href="${mailto}" style="color:inherit;text-decoration:underline;">Click here to send via your email app</a>.`;
       feedback.style.display = 'block';
     } finally {
       if (submitBtn) {

@@ -219,14 +219,18 @@ function initPortfolioFilter() {
   });
 }
 
-/* 8. Contact Form Handling */
+/* 8. Contact Form Handling (Direct Email via FormSubmit.co) */
 function initContactForm() {
   const form = document.getElementById('contact-form');
   const feedback = document.getElementById('form-feedback');
 
   if (!form || !feedback) return;
 
-  form.addEventListener('submit', (e) => {
+  const submitBtn = form.querySelector('button[type="submit"]');
+  const originalBtnText = submitBtn ? submitBtn.innerHTML : 'Send Message';
+  const targetEmail = 'mdahmed08061994@gmail.com';
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     const name = document.getElementById('name-field').value.trim();
@@ -236,16 +240,51 @@ function initContactForm() {
 
     if (!name || !email || !message) return;
 
-    const mailto = `mailto:mdahmed08061994@gmail.com?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = 'Sending...';
+    }
 
-    feedback.className = 'form-feedback success';
-    feedback.innerHTML = `âœ“ Thank you, <strong>${name}</strong>! Preparing direct email to <strong>mdahmed08061994@gmail.com</strong>...`;
-    feedback.style.display = 'block';
+    feedback.className = 'form-feedback';
+    feedback.style.display = 'none';
 
-    setTimeout(() => {
-      window.location.href = mailto;
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${targetEmail}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          _replyto: email,
+          _subject: `${subject} - ${name}`,
+          message
+        })
+      });
+
+      const result = await response.json().catch(() => ({}));
+
+      if (!response.ok || result.success === 'false' || result.success === false) {
+        throw new Error(result.message || 'Unable to send message right now.');
+      }
+
+      feedback.className = 'form-feedback success';
+      feedback.innerHTML = `&#10003; Thank you, <strong>${name}</strong>! Your message has been sent directly to <strong>${targetEmail}</strong>.`;
+      feedback.style.display = 'block';
       form.reset();
-    }, 1000);
+    } catch (err) {
+      const mailto = `mailto:${targetEmail}?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
+      feedback.className = 'form-feedback error';
+      feedback.innerHTML = `Could not send automatically. <a href="${mailto}" style="color:inherit;text-decoration:underline;">Click here to send via your email app</a>.`;
+      feedback.style.display = 'block';
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnText;
+      }
+    }
   });
 }
 

@@ -9,7 +9,7 @@ A modern, high-converting, and executive-level personal portfolio website and AT
 - **Executive Aesthetic:** Tailored Dark Mode (default) with smooth Light Mode toggle.
 - **Dynamic Micro-Interactions:** Smooth scrolling, intersection observers, active navigation indicators, and counter animations.
 - **Hero & Value Proposition:** High-contrast headline, availability badge, quick-action CTAs, and portrait frame.
-- **4 Key Career Metrics:** 7+ Years Experience, 97% CSAT, 95% Retention, 95% CRM Automation.
+- **4 Key Career Metrics:** 8+ Years Total Experience (5+ EdTech & SaaS), 97% CSAT, 95% Retention, 95% CRM Automation.
 - **Curated Case Studies & Filter Tabs:** Interactive filtering for CRM Automation, Retention & Growth, and Program Delivery.
 - **Career Timeline & Education:** Chronological track covering roles at iamneo, Turito, Vedantu, Destination Insurance, and Tata Business Services, paired with MCA & B.Sc. credentials.
 - **Visual Skills Matrix:** Categorized skill cards with animated progress indicators.

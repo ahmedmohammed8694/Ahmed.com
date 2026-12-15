@@ -2403,6 +2403,13 @@ textarea.form-control {
   border: 1px solid #a7f3d0;
 }
 
+.form-feedback.error {
+  display: block;
+  background: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}
+
 /*--------------------------------------------------------------
 # Footer (Glassmorphic)
 --------------------------------------------------------------*/

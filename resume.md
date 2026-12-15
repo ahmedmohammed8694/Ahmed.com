@@ -6,7 +6,7 @@ Hyderabad, Telangana, India • +91-9014008694 • [mdahmed08061994@gmail.com](m
 ---
 
 ### PROFESSIONAL SUMMARY
-Client Relationship Manager with **6+ years across EdTech and SaaS**, spanning program delivery, client success, and operations. Managed IT upskilling programs for **15 enterprise and academic partners** across Andhra Pradesh and Telangana, coordinating **13 concurrent programs** and supporting **15,000+ learners**. Built client trust through data-backed reporting and drove retention above **90%** across multiple client-facing roles. Skilled in cross-functional coordination across content, product, tech, and operations to deliver programs on schedule. Experienced in building full-stack web applications and CRM automations.
+Client Relationship Manager with **8+ years of total experience (including 5+ years across EdTech and SaaS)**, spanning program delivery, client success, and operations. Managed IT upskilling programs for **15 enterprise and academic partners** across Andhra Pradesh and Telangana, supporting **15,000+ learners** (**97% on-time milestone delivery**), and previously sustained a **95% renewal rate** across **200+ student accounts**. Built client trust through data-backed reporting and drove retention above **90%** across multiple client-facing roles. Skilled in cross-functional coordination across content, product, tech, and operations to deliver programs on schedule. Experienced in building full-stack web applications and CRM automations.
 
 ---
 
@@ -20,39 +20,37 @@ Client Relationship Manager with **6+ years across EdTech and SaaS**, spanning p
 
 ### PROFESSIONAL EXPERIENCE
 
-#### **Iamneo.ai** | Hyderabad, Telangana, India
-**Client Relationship Manager** | *March 2025 – August 2026*
-- Managed end-to-end IT upskilling program delivery across **15 enterprise and academic partner institutions** in Andhra Pradesh and Telangana.
-- Coordinated **13 concurrent training programs**, supporting **15,000+ active learners** across the partner network.
-- Slashed program delivery timelines by **20%** through structured milestone tracking and weekly alignment meetings across product, content, and tech teams.
-- Maintained a **97% on-schedule milestone delivery rate** across all partner engagements.
-- Addressed delivery bottlenecks and resolved escalations within defined turnaround SLAs, maintaining strong partner relationships and driving repeat engagements.
-- Delivered data-backed weekly and monthly progress reports to institutional leadership, providing visibility into learner progression, assessment performance, and curriculum milestones.
+#### **Iamneo.ai** | Hyderabad, India
+**Client Relationship Manager** | *Mar 2025 – Aug 2026*
+- Managed IT upskilling and assessment programs for **15 enterprise and academic partners** across Andhra Pradesh and Telangana, supporting **15,000+ learners**.
+- Delivered **97% of program milestones on schedule** by aligning client requirements, running regular progress reviews, and tracking cross-team deliverables.
+- Simplified learner intake and partner communication workflows to speed up institutional onboarding.
+- Consolidated milestone tracking from scattered spreadsheets into a single shared reporting tracker, reducing missed deadlines across delivery teams.
 
-#### **Turito Inc.** | Hyderabad, Telangana, India
-**Relationship Manager** | *May 2024 – February 2025*
-- Managed client accounts across educational programs, sustaining a **97% client satisfaction (CSAT)** score and a **95% retention rate**.
-- Automated CRM workflows, standardizing status tracking and reducing manual follow-up effort by **95%**.
-- Served as primary escalation point for client concerns, resolving service delivery and onboarding issues within SLA targets.
-- Handled cross-functional coordination between sales, delivery, and tech support teams to keep accounts aligned and informed.
+#### **Turito Inc.** | Hyderabad, India
+**Relationship Manager** | *May 2024 – Feb 2025*
+- Owned EdTech client accounts through regular account reviews and CSAT/NPS feedback tracking to maintain retention and satisfaction.
+- Built automated follow-up workflows in **HubSpot CRM**, reducing manual outreach effort and standardizing response timelines.
+- Drove account reviews to surface upsell and expansion opportunities.
 
-#### **Vedantu Innovations Pvt. Ltd** | Hyderabad, Telangana, India
-**Senior Student Account Manager** | *November 2020 – February 2024*
-- Managed relationship and retention for a portfolio of **200+ student accounts**, achieving consistent **95% renewal rates**.
-- Built and maintained engagement tracking dashboards using Excel and Google Sheets to monitor attendance, academic milestones, and renewal risk indicators.
-- Resolved parent escalations regarding academic schedules, tutor allocation, and service issues with rapid response times.
-- Conducted periodic review meetings with parents and students to discuss progress and gather feedback for service improvement.
+#### **Vedantu Innovations Pvt. Ltd.** | Hyderabad, India
+**Senior Student Account Manager** | *Nov 2020 – Feb 2024*
+- Managed **200+ active student accounts**—tracking engagement, progress, and churn risk—and sustained a **95% renewal rate** through structured mentoring and proactive outreach.
+- Flagged at-risk accounts early and ran proactive retention check-ins with students and parents.
+- Built Excel and Google Sheets tracking dashboards for academic and content teams to monitor student outcomes.
+- Partnered with academic, content, and tech teams to resolve escalations and keep account delivery on schedule.
 
-#### **Destination Insurance Web Aggregators** | Hyderabad, Telangana, India
-**Web Aggregator** | *November 2019 – October 2020*
-- Built and maintained client relationships, providing consultation on life and general insurance products; sustained **98% CSAT**.
-- Collaborated across sales and operations teams to streamline product recommendations and policy issuance processes.
-- Tracked client engagement and satisfaction metrics to identify cross-sell opportunities and improve retention.
+---
 
-#### **Tata Business Support Services Pvt. Ltd** | Hyderabad, Telangana, India
-**Customer Care Executive** | *April 2016 – April 2018*
-- Handled inbound and outbound customer inquiries for telecommunications clients, achieving a **90% first-contact resolution (FCR)** rate.
-- Maintained SLA compliance across high-volume daily ticket queues, logging customer interactions in CRM tools.
+### EARLIER EXPERIENCE
+
+#### **Destination Insurance Web Aggregators** | Hyderabad, India
+**Sales & Business Development Associate (Insurance)** | *Nov 2019 – Oct 2020 (Concurrent with MCA)*
+- Advised clients on insurance plans, coverage, and claims while maintaining a **98% customer satisfaction score**.
+
+#### **Tata Business Support Services Pvt. Ltd.** | Hyderabad, India
+**Customer Care Executive** | *Apr 2016 – Apr 2018 (Partly concurrent with MCA)*
+- Resolved inbound customer queries in line with defined SLAs and quality feedback standards.
 
 ---
 

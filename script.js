@@ -275,7 +275,7 @@ function initContactForm() {
       }
 
       feedback.className = 'form-feedback success';
-      feedback.innerHTML = `&#10003; Thank you, <strong>${name}</strong>! Your message has been sent directly to <strong>${targetEmail}</strong>.`;
+      feedback.innerHTML = `&#10003; Thank you, <strong>${name}</strong>! Your message has been sent successfully.`;
       feedback.style.display = 'block';
       form.reset();
     } catch (err) {

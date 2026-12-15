@@ -1,4 +1,4 @@
-const TARGET_EMAIL = 'mdahmed08061994@gmail.com';
+const DEFAULT_TARGET_EMAIL = 'ahmed.mohammed8694@gmail.com';
 
 function jsonResponse(payload, status = 200) {
   return new Response(JSON.stringify(payload), {
@@ -8,6 +8,7 @@ function jsonResponse(payload, status = 200) {
 }
 
 async function sendViaResend(env, { name, email, subject, message }) {
+  const toEmail = env.MAIL_TO || DEFAULT_TARGET_EMAIL;
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: {
@@ -16,7 +17,7 @@ async function sendViaResend(env, { name, email, subject, message }) {
     },
     body: JSON.stringify({
       from: env.MAIL_FROM || 'Portfolio Contact <onboarding@resend.dev>',
-      to: [TARGET_EMAIL],
+      to: [toEmail],
       reply_to: email,
       subject: `[Portfolio] ${subject} - ${name}`,
       text: `Name: ${name}\nEmail: ${email}\nSubject: ${subject}\n\n${message}`

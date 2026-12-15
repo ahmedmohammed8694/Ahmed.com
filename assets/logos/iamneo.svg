@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+  <defs>
+    <linearGradient id="neoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00DFD8"/>
+      <stop offset="50%" stop-color="#007CF0"/>
+      <stop offset="100%" stop-color="#7928CA"/>
+    </linearGradient>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00DFD8"/>
+      <stop offset="100%" stop-color="#7928CA"/>
+    </linearGradient>
+  </defs>
+  <!-- Modern Tech Node Icon -->
+  <g transform="translate(6, 10)">
+    <rect x="0" y="0" width="40" height="40" rx="10" fill="url(#iconGrad)" opacity="0.18"/>
+    <rect x="0" y="0" width="40" height="40" rx="10" fill="none" stroke="url(#iconGrad)" stroke-width="1.5"/>
+    <circle cx="20" cy="20" r="7" fill="url(#iconGrad)"/>
+    <circle cx="20" cy="11" r="3" fill="#00DFD8"/>
+    <circle cx="29" cy="25" r="3" fill="#7928CA"/>
+    <circle cx="11" cy="25" r="3" fill="#007CF0"/>
+    <line x1="20" y1="14" x2="20" y2="17" stroke="#00DFD8" stroke-width="1.5"/>
+    <line x1="26" y1="23" x2="23" y2="21" stroke="#7928CA" stroke-width="1.5"/>
+    <line x1="14" y1="23" x2="17" y2="21" stroke="#007CF0" stroke-width="1.5"/>
+  </g>
+  <!-- Wordmark: iamneo -->
+  <text x="56" y="38" font-family="'Poppins', 'Inter', -apple-system, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">iam<tspan fill="url(#neoGrad)">neo</tspan><tspan fill="#00DFD8" font-size="20">.ai</tspan></text>
+</svg>

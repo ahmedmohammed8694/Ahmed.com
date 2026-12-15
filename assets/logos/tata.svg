@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+  <defs>
+    <linearGradient id="tataGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#005691"/>
+      <stop offset="100%" stop-color="#003366"/>
+    </linearGradient>
+  </defs>
+  <!-- Authentic Tata Blue Circle with Double-Arc Monogram -->
+  <g transform="translate(6, 10)">
+    <rect x="0" y="0" width="40" height="40" rx="10" fill="url(#tataGrad)" opacity="0.25"/>
+    <rect x="0" y="0" width="40" height="40" rx="10" fill="none" stroke="#0072BC" stroke-width="1.5"/>
+    <circle cx="20" cy="20" r="14" fill="#005691"/>
+    <!-- Iconic Tata Fontain arcs -->
+    <path d="M15 16 C18 16 20 22 20 26 C20 22 22 16 25 16" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M12 18 C16 18 19 24 19 27" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M28 18 C24 18 21 24 21 27" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <!-- Wordmark: TATA BSS -->
+  <text x="56" y="32" font-family="'Helvetica Neue', 'Arial', sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" letter-spacing="3">TATA</text>
+  <text x="56" y="46" font-family="'Inter', sans-serif" font-size="10" font-weight="600" fill="#94A3B8" letter-spacing="0.8">BUSINESS SUPPORT SERVICES</text>
+</svg>

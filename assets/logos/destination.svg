@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60">
+  <defs>
+    <linearGradient id="destGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+  </defs>
+  <!-- Protective Shield Emblem -->
+  <g transform="translate(6, 10)">
+    <rect x="0" y="0" width="40" height="40" rx="10" fill="url(#destGrad)" opacity="0.2"/>
+    <rect x="0" y="0" width="40" height="40" rx="10" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <!-- Insurance Umbrella / Shield -->
+    <path d="M20 13 C26 13 29 16 30 19 L10 19 C11 16 14 13 20 13 Z" fill="#38BDF8"/>
+    <line x1="20" y1="19" x2="20" y2="28" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M20 28 C20 30 17 30 17 28" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- Wordmark: Destination Insurance -->
+  <text x="56" y="32" font-family="'Poppins', 'Inter', sans-serif" font-size="19" font-weight="800" fill="#F8FAFC" letter-spacing="0.5">DESTINATION</text>
+  <text x="56" y="46" font-family="'Inter', sans-serif" font-size="9.5" font-weight="600" fill="#38BDF8" letter-spacing="1">INSURANCE AGGREGATORS</text>
+</svg>

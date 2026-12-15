@@ -1,912 +1,1651 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mohammed Ahmed - Resume | Client Relationship Manager & Customer Success</title>
-  <meta name="description" content="Professional Resume of Mohammed Ahmed - Client Relationship Manager & Customer Success Specialist with 7+ years of experience in EdTech, IT Services, and CRM Automation.">
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Mohammed Ahmed | Client Relationship Manager & Customer Success</title>
+  <meta content="Professional Portfolio of Mohammed Ahmed - Client Relationship Manager & Customer Success Specialist with 7+ years of experience across EdTech, IT Services, and CRM Automation." name="description">
+  <meta content="Mohammed Ahmed, Customer Success Manager, Client Relationship Specialist, EdTech, CRM Automation, Retention, Hyderabad" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/profile-placeholder.svg" rel="icon" type="image/svg+xml">
+
+  <!-- Google Fonts (iPortfolio Typography) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #1e293b;
-      --primary-light: #334155;
-      --accent: #2563eb;
-      --accent-light: #eff6ff;
-      --accent-border: #bfdbfe;
-      --success: #059669;
-      --success-light: #ecfdf5;
-      --text-main: #0f172a;
-      --text-muted: #475569;
-      --text-light: #64748b;
-      --bg: #f8fafc;
-      --card-bg: #ffffff;
-      --border: #e2e8f0;
-      --border-subtle: #f1f5f9;
-      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.05);
-      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.03);
-      --radius: 12px;
-      --radius-sm: 6px;
-    }
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+  <!-- Bootstrap Icons CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
-    body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text-main);
-      line-height: 1.55;
-      font-size: 14.5px;
-      -webkit-font-smoothing: antialiased;
-      padding: 30px 16px;
-    }
-
-    /* Print & Controls Bar */
-    .controls-bar {
-      max-width: 900px;
-      margin: 0 auto 16px auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #ffffff;
-      padding: 10px 18px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .badge-status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--success);
-      background: var(--success-light);
-      padding: 5px 12px;
-      border-radius: 9999px;
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--success);
-      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.2);
-    }
-
-    .btn-group {
-      display: flex;
-      gap: 10px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      color: var(--text-main);
-      padding: 7px 14px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 13px;
-      cursor: pointer;
-      text-decoration: none;
-      transition: all 0.15s ease;
-    }
-
-    .btn:hover {
-      background: #f1f5f9;
-      border-color: #cbd5e1;
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background: #1d4ed8;
-      border-color: #1d4ed8;
-    }
-
-    /* Resume Document Container */
-    .resume-container {
-      max-width: 900px;
-      margin: 0 auto;
-      background: var(--card-bg);
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-lg);
-      padding: 36px 42px;
-    }
-
-    /* Header Section */
-    .header {
-      border-bottom: 2px solid var(--border-subtle);
-      padding-bottom: 16px;
-      margin-bottom: 16px;
-    }
-
-    .header-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    .name-title h1 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 30px;
-      font-weight: 700;
-      color: var(--primary);
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-    }
-
-    .target-role {
-      font-size: 15.5px;
-      font-weight: 600;
-      color: var(--accent);
-      margin-top: 4px;
-    }
-
-    .contact-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 16px;
-      margin-top: 12px;
-      font-size: 13px;
-      color: var(--text-muted);
-    }
-
-    .contact-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .contact-item a {
-      color: var(--text-muted);
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 0.15s ease;
-    }
-
-    .contact-item a:hover {
-      color: var(--accent);
-      text-decoration: underline;
-    }
-
-    /* Quick Metrics Highlight Banner */
-    .metrics-banner {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      background: #f8fafc;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 14px;
-      margin-bottom: 18px;
-    }
-
-    .metric-card {
-      text-align: center;
-    }
-
-    .metric-val {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 22px;
-      font-weight: 700;
-      color: var(--accent);
-      line-height: 1.1;
-    }
-
-    .metric-lbl {
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      color: var(--text-light);
-      margin-top: 2px;
-    }
-
-    /* Section Styling */
-    .section {
-      margin-bottom: 18px;
-    }
-
-    .section-title {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.07em;
-      color: var(--primary);
-      margin-bottom: 10px;
-      padding-bottom: 4px;
-      border-bottom: 1.5px solid var(--border);
-    }
-
-    .section-title svg {
-      color: var(--accent);
-    }
-
-    /* Summary */
-    .summary-text {
-      color: var(--text-muted);
-      font-size: 13.5px;
-      line-height: 1.55;
-      text-align: justify;
-    }
-
-    .summary-text strong {
-      color: var(--primary);
-    }
-
-    /* Skills Grid */
-    .skills-container {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-
-    .skill-category {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 10px 12px;
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
-
-    .skill-cat-title {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--primary-light);
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-    }
-
-    .tag {
-      font-size: 11.5px;
-      font-weight: 500;
-      color: var(--text-muted);
-      background: #f1f5f9;
-      padding: 2px 7px;
-      border-radius: 4px;
-      border: 1px solid #e2e8f0;
-    }
-
-    .tag-accent {
-      background: var(--accent-light);
-      color: var(--accent);
-      border-color: var(--accent-border);
-      font-weight: 600;
-    }
-
-    /* Experience Timeline */
-    .timeline {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .timeline-item {
-      position: relative;
-      page-break-inside: avoid;
-      break-inside: avoid;
-    }
-
-    .job-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 4px;
-      margin-bottom: 3px;
-    }
-
-    .job-title-company {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--primary);
-    }
-
-    .company-name {
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    .job-meta {
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--text-light);
-      display: flex;
-      gap: 8px;
-      align-items: center;
-    }
-
-    .location-tag {
-      color: var(--text-light);
-      font-weight: 400;
-    }
-
-    .bullet-list {
-      list-style-type: none;
-      padding-left: 0;
-      margin-top: 5px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .bullet-list li {
-      position: relative;
-      padding-left: 16px;
-      font-size: 13px;
-      color: var(--text-muted);
-      line-height: 1.45;
-    }
-
-    .bullet-list li::before {
-      content: "•";
-      position: absolute;
-      left: 3px;
-      color: var(--accent);
-      font-weight: 800;
-      font-size: 15px;
-      line-height: 1;
-      top: 1px;
-    }
-
-    .bullet-list strong {
-      color: var(--primary);
-      font-weight: 600;
-    }
-
-    /* Education & Certifications 2-Column */
-    .two-col-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      page-break-inside: avoid;
-      break-inside: avoid;
-    }
-
-    .edu-card, .cert-card {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 10px 12px;
-      page-break-inside: avoid;
-      break-inside: avoid;
-    }
-
-    .edu-title {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--primary);
-    }
-
-    .edu-school {
-      font-size: 12.5px;
-      color: var(--accent);
-      font-weight: 600;
-      margin-top: 1px;
-    }
-
-    .edu-dates {
-      font-size: 11.5px;
-      color: var(--text-light);
-      margin-top: 2px;
-    }
-
-    /* Print Stylesheet Optimization */
-    @media print {
-      body {
-        background: #ffffff !important;
-        padding: 0 !important;
-        color: #000000 !important;
-        font-size: 12px !important;
-        line-height: 1.4 !important;
-      }
-
-      .controls-bar {
-        display: none !important;
-      }
-
-      .resume-container {
-        border: none !important;
-        box-shadow: none !important;
-        padding: 0 !important;
-        max-width: 100% !important;
-      }
-
-      .header {
-        padding-bottom: 8px !important;
-        margin-bottom: 10px !important;
-      }
-
-      .name-title h1 {
-        font-size: 24px !important;
-      }
-
-      .target-role {
-        font-size: 13.5px !important;
-        margin-top: 2px !important;
-      }
-
-      .contact-grid {
-        gap: 4px 12px !important;
-        margin-top: 8px !important;
-        font-size: 11.5px !important;
-      }
-
-      .metrics-banner {
-        padding: 6px 10px !important;
-        margin-bottom: 10px !important;
-        gap: 8px !important;
-        border: 1px solid #cbd5e1 !important;
-        background: #f8fafc !important;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      .metric-val {
-        font-size: 18px !important;
-      }
-
-      .metric-lbl {
-        font-size: 10px !important;
-      }
-
-      .section {
-        margin-bottom: 10px !important;
-      }
-
-      .section-title {
-        font-size: 12px !important;
-        margin-bottom: 6px !important;
-        padding-bottom: 2px !important;
-      }
-
-      .summary-text {
-        font-size: 11.5px !important;
-        line-height: 1.4 !important;
-      }
-
-      .skills-container {
-        gap: 8px !important;
-        margin-bottom: 4px !important;
-      }
-
-      .skill-category {
-        padding: 6px 8px !important;
-      }
-
-      .skill-cat-title {
-        font-size: 11.5px !important;
-        margin-bottom: 4px !important;
-      }
-
-      .skill-tags {
-        gap: 4px !important;
-      }
-
-      .timeline {
-        gap: 10px !important;
-      }
-
-      .bullet-list {
-        margin-top: 3px !important;
-        gap: 2px !important;
-      }
-
-      .bullet-list li {
-        font-size: 11px !important;
-        line-height: 1.35 !important;
-        padding-left: 14px !important;
-      }
-
-      .job-header {
-        margin-bottom: 1px !important;
-      }
-
-      .job-title-company {
-        font-size: 12.5px !important;
-      }
-
-      .job-meta {
-        font-size: 11px !important;
-      }
-
-      .two-col-grid {
-        gap: 10px !important;
-        margin-top: 4px !important;
-      }
-
-      .edu-card, .cert-card {
-        padding: 5px 8px !important;
-      }
-
-      .edu-title {
-        font-size: 11.5px !important;
-      }
-
-      .edu-school {
-        font-size: 11px !important;
-      }
-
-      .edu-dates {
-        font-size: 10px !important;
-      }
-
-      .tag {
-        font-size: 10px !important;
-        padding: 1px 5px !important;
-        border: 1px solid #cbd5e1 !important;
-        background: #f1f5f9 !important;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      .tag-accent {
-        background: #eff6ff !important;
-        border-color: #bfdbfe !important;
-        color: #1d4ed8 !important;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      a {
-        text-decoration: none !important;
-        color: #0f172a !important;
-      }
-
-      .timeline-item, .edu-card, .cert-card, .skills-container, .two-col-grid {
-        page-break-inside: avoid !important;
-        break-inside: avoid !important;
-      }
-
-      @page {
-        margin: 8mm 10mm;
-        size: A4 portrait;
-      }
-    }
-
-    @media (max-width: 768px) {
-      .resume-container {
-        padding: 24px 20px;
-      }
-      .metrics-banner {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .two-col-grid {
-        grid-template-columns: 1fr;
-      }
-      .controls-bar {
-        flex-direction: column;
-        gap: 12px;
-        align-items: stretch;
-      }
-      .btn-group {
-        justify-content: stretch;
-      }
-      .btn {
-        flex: 1;
-        justify-content: center;
-      }
-    }
-  </style>
+  <!-- Main iPortfolio Template CSS -->
+  <link href="style.css?v=20261026_09" rel="stylesheet">
 </head>
-<body>
 
-  <!-- Screen Top Control Bar (Hidden when printed) -->
-  <aside class="controls-bar" aria-label="Resume Actions">
-    <div class="badge-status">
-      <span class="status-dot"></span> Open to Opportunities (CSM • AM • CRM Ops)
+<body class="index-page">
+
+  <!-- Global Full-Page Panoramic Background Slider (Active across all pages/sections of the portfolio) -->
+  <div class="global-bg-slider" id="global-bg-slider" aria-hidden="true">
+    <div class="global-bg-slide active" id="global-bg-1" style="background-image: url('assets/bg/bg-5.jpg');"></div>
+    <div class="global-bg-slide" id="global-bg-2"></div>
+    <div class="global-bg-overlay"></div>
+  </div>
+
+  <!-- Persistent Floating Background Scene Controller (Accessible on all pages/sections) -->
+  <div class="global-bg-control" id="global-bg-control">
+    <span class="bg-scene-indicator" id="bg-scene-indicator"><i class="bi bi-geo-alt"></i> Scenic Overlook (5/8)</span>
+    <button class="bg-shuffle-btn" id="btn-shuffle-bg" title="Switch to another random background scene from Images collection">
+      <i class="bi bi-shuffle"></i> <span>Shuffle Background</span>
+    </button>
+  </div>
+
+  <!-- Mobile Toggle Button -->
+  <i class="header-toggle bi bi-list"></i>
+
+  <!-- Left Sidebar Header (Fixed 300px) -->
+  <header id="header" class="header dark-background d-flex flex-column">
+
+    <div class="profile-img">
+      <img src="assets/profile-avatar.jpg" alt="Mohammed Ahmed" class="img-fluid rounded-circle" onerror="this.src='assets/profile-placeholder.svg'">
     </div>
-    <div class="btn-group">
-      <button class="btn btn-primary" onclick="window.print()" title="Print or Save as PDF">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
-        Print / PDF
-      </button>
-      <a class="btn" href="resume.md" download="Mohammed_Ahmed_Resume.md" title="Download Markdown Version">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-        Download Markdown
+
+    <div class="logo">
+      <h1 class="sitename">Mohammed Ahmed</h1>
+      <p class="tagline">Client Relationship Manager</p>
+    </div>
+
+    <div class="social-links text-center">
+      <a href="https://www.linkedin.com/in/ahmed8694" target="_blank" rel="noopener" class="linkedin" title="LinkedIn Profile"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/ahmedmohammed8694" target="_blank" rel="noopener" class="github" title="GitHub Profile"><i class="bi bi-github"></i></a>
+      <a href="mailto:mdahmed08061994@gmail.com" class="email" title="Email Mohammed Ahmed"><i class="bi bi-envelope-fill"></i></a>
+      <a href="tel:+919014008694" class="phone" title="Call / WhatsApp"><i class="bi bi-telephone-fill"></i></a>
+      <a href="https://midnightstories.dpdns.org" target="_blank" rel="noopener" class="portfolio-web" title="Live Project: Midnight Stories"><i class="bi bi-globe"></i></a>
+    </div>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i>About</a></li>
+        <li><a href="#stats"><i class="bi bi-speedometer2 navicon"></i>Stats</a></li>
+        <li><a href="#skills"><i class="bi bi-bar-chart navicon"></i>Skills</a></li>
+        <li><a href="#philosophy"><i class="bi bi-compass navicon"></i>Philosophy</a></li>
+        <li><a href="#resume"><i class="bi bi-briefcase navicon"></i>Work Details</a></li>
+        <li><a href="#education"><i class="bi bi-mortarboard navicon"></i>Education &amp; Certs</a></li>
+        <li><a href="#portfolio"><i class="bi bi-images navicon"></i>Portfolio</a></li>
+        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i>Services</a></li>
+        <li><a href="#contact"><i class="bi bi-envelope navicon"></i>Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Sidebar Resume Download Callout -->
+    <div class="sidebar-cta">
+      <a href="Mohammed_Ahmed_Resume.pdf" download class="sidebar-btn sidebar-btn-primary" title="Download Verified PDF Resume">
+        <i class="bi bi-file-pdf"></i> Download PDF
       </a>
-      <a class="btn" href="https://www.linkedin.com/in/ma8694" target="_blank" rel="noopener">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.68 1.68 0 1 0 0-3.36 1.68 1.68 0 0 0 0 3.36m1.4 10.24v-8.37H5.06v8.37h2.8z"/></svg>
-        LinkedIn
+      <a href="resume.html" class="sidebar-btn sidebar-btn-secondary" title="View Print-Ready Web Resume">
+        <i class="bi bi-box-arrow-up-right"></i> Web Resume
       </a>
     </div>
-  </aside>
 
-  <!-- Resume Container -->
-  <main class="resume-container">
-    
-    <!-- Header -->
-    <header class="header">
-      <div class="header-top">
-        <div class="name-title">
-          <h1>Mohammed Ahmed</h1>
-          <div class="target-role">Client Relationship Manager | Customer Success & Account Growth Specialist</div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="main" id="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container" data-aos="fade-up">
+        <h2>Mohammed Ahmed</h2>
+        <p>I'm a <span class="typed" data-typed-items="Client Relationship Manager, Customer Success Specialist, CRM Automation Architect, Retention Strategist, Account Growth Leader"></span><span class="typed-cursor">|</span></p>
+
+        <div class="hero-btns">
+          <a href="#resume" class="hero-btn hero-btn-primary">
+            <i class="bi bi-file-earmark-text"></i> View Resume
+          </a>
+          <a href="#portfolio" class="hero-btn hero-btn-outline">
+            <i class="bi bi-briefcase"></i> View Projects
+          </a>
+          <a href="Mohammed_Ahmed_Resume.pdf" download class="hero-btn hero-btn-outline">
+            <i class="bi bi-download"></i> Download PDF
+          </a>
+          <a href="#contact" class="hero-btn hero-btn-outline">
+            <i class="bi bi-chat-dots"></i> Get in Touch
+          </a>
+        </div>
+      </div>
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container section-title">
+        <h2>About</h2>
+        <p>
+          Client Relationship Manager with 6+ years across EdTech and SaaS, spanning program delivery, client success, and operations. Managed IT upskilling programs for 15 enterprise and academic partners across Andhra Pradesh and Telangana, coordinating 13 concurrent programs and supporting 15,000+ learners. Built client trust through data-backed reporting and drove retention above 90% across multiple client-facing roles.
+        </p>
+      </div>
+
+      <div class="container">
+        <div class="about-grid">
+          
+          <div class="profile-card">
+            <img src="assets/profile-about.jpg?v=3" alt="Mohammed Ahmed Profile" class="img-fluid" onerror="this.src='assets/profile-placeholder.svg'">
+            
+            <div class="profile-meta-badge">
+              <h4>Mohammed Ahmed</h4>
+              <p><i class="bi bi-patch-check-fill"></i> Client Relationship Manager</p>
+              <div class="profile-badges-row">
+                <span class="p-badge"><i class="bi bi-briefcase"></i> 6+ Yrs Exp</span>
+                <span class="p-badge"><i class="bi bi-people"></i> 15k+ Learners</span>
+                <span class="p-badge"><i class="bi bi-check2-circle"></i> 97% Milestones</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="content">
+            <h3>Client Relationship Manager</h3>
+            <p class="lead">
+              "My approach is simple: understand what clients actually need, align that with what the business delivers, and build data-backed systems that make that connection repeatable."
+            </p>
+
+            <ul class="info-list">
+              <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+91 9014008694</span></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>mdahmed08061994@gmail.com</span></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Hyderabad, Telangana, India</span></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>MCA (2020) &amp; B.Sc (2016)</span></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Experience:</strong> <span>6+ Years (EdTech &amp; SaaS)</span></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Speciality:</strong> <span>Program Delivery &amp; Retention Strategy</span></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Technical:</strong> <span>Next.js, TypeScript, PostgreSQL, Cloudflare</span></li>
+              <li><i class="bi bi-chevron-right"></i> <strong>Availability:</strong> <span style="color:#059669; font-weight:700;">Open to Opportunities</span></li>
+            </ul>
+
+            <p class="bio-text">
+              I've driven program governance and client growth across fast-paced organizations (<strong>Iamneo.ai</strong>, <strong>Turito Inc.</strong>, <strong>Vedantu</strong>), hitting <strong>97% of delivery milestones</strong>, scaling operations across <strong>15,000+ learners</strong>, and sustaining <strong>95%+ client retention</strong>. In addition to client-facing leadership, I architect end-to-end cloud platforms (Next.js, TypeScript, Prisma, PostgreSQL/PostGIS, Cloudflare stack). Currently open to roles in: <strong>Client Relationship Management, Program Delivery, Customer Success, and Account Management</strong>.
+            </p>
+          </div>
+
         </div>
       </div>
 
-      <div class="contact-grid">
-        <div class="contact-item">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-          Hyderabad, Telangana, India
-        </div>
-        <div class="contact-item">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-          <a href="tel:+919014008694">+91 9014008694</a> / <a href="tel:+918686871994">+91 8686871994</a>
-        </div>
-        <div class="contact-item">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-          <a href="mailto:ahmed.mohammed8694@gmail.com">ahmed.mohammed8694@gmail.com</a>
-        </div>
-        <div class="contact-item">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.68 1.68 0 1 0 0-3.36 1.68 1.68 0 0 0 0 3.36m1.4 10.24v-8.37H5.06v8.37h2.8z"/></svg>
-          <a href="https://www.linkedin.com/in/ma8694" target="_blank" rel="noopener">linkedin.com/in/ma8694</a>
-        </div>
-        <div class="contact-item">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-          <a href="https://ahmedmohammed8694.wixsite.com/myportfolio" target="_blank" rel="noopener">Portfolio Website</a>
-        </div>
-      </div>
-    </header>
+    </section><!-- /About Section -->
 
-    <!-- Key Performance Metrics Highlights -->
-    <section class="metrics-banner" aria-label="Key Career Metrics">
-      <div class="metric-card">
-        <div class="metric-val">7+ Yrs</div>
-        <div class="metric-lbl">Industry Exp</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-val">97%</div>
-        <div class="metric-lbl">Client CSAT</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-val">95%</div>
-        <div class="metric-lbl">Retention Rate</div>
-      </div>
-      <div class="metric-card">
-        <div class="metric-val">95%</div>
-        <div class="metric-lbl">Effort Automated</div>
-      </div>
-    </section>
+    <!-- Stats Section -->
+    <section id="stats" class="stats section light-background">
+      <div class="container">
+        <div class="stats-grid">
 
-    <!-- Professional Summary -->
-    <section class="section" aria-labelledby="summary-title">
-      <h2 id="summary-title" class="section-title">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-        Executive Summary
-      </h2>
-      <p class="summary-text">
-        High-performing <strong>Client Relationship Manager & Customer Success Specialist</strong> with over <strong>7+ years of experience</strong> driving client retention, recurring revenue growth, and operational automation across EdTech, IT services, and insurance verticals. Consistent history of sustaining <strong>97% client satisfaction</strong> and <strong>95% account retention</strong> while scaling large-scale portfolios of up to <strong>300+ accounts</strong> simultaneously. Proven expertise in building automated CRM pipelines that eliminated 95% of manual operational friction, running strategic QBRs that uncover high-margin expansion opportunities, and aligning cross-functional tech, product, and operations teams to elevate the customer journey.
+          <div class="stats-item">
+            <i class="bi bi-briefcase"></i>
+            <div class="stats-info">
+              <span class="count" data-target="6" data-suffix="+">6+</span>
+              <p>Years in EdTech &amp; SaaS</p>
+            </div>
+          </div>
+
+          <div class="stats-item">
+            <i class="bi bi-people"></i>
+            <div class="stats-info">
+              <span class="count" data-target="15" data-suffix="k+">15k+</span>
+              <p>Learners Supported</p>
+            </div>
+          </div>
+
+          <div class="stats-item">
+            <i class="bi bi-check2-circle"></i>
+            <div class="stats-info">
+              <span class="count" data-target="97" data-suffix="%">97%</span>
+              <p>Milestones on Schedule</p>
+            </div>
+          </div>
+
+          <div class="stats-item">
+            <i class="bi bi-heart-pulse"></i>
+            <div class="stats-info">
+              <span class="count" data-target="95" data-suffix="%">95%</span>
+              <p>Account Retention Rate</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section><!-- /Stats Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <div class="container section-title">
+        <h2>Skills</h2>
+        <p>A proven operational and technical toolkit spanning program delivery, retention strategy, analytics, and full-stack cloud systems.</p>
+      </div>
+
+      <div class="container">
+
+        <!-- ── SKILL TABS ──────────────────────────────── -->
+        <div class="skills-tab-nav">
+          <button class="skills-tab-btn active" data-tab="technical">
+            <i class="bi bi-cpu-fill"></i> Technical Skills
+          </button>
+          <button class="skills-tab-btn" data-tab="professional">
+            <i class="bi bi-people-fill"></i> Professional Skills
+          </button>
+        </div>
+
+        <!-- ── TECHNICAL SKILLS ────────────────────────── -->
+        <div class="skills-tab-panel active" id="tab-technical">
+          <div class="skill-cards-grid">
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#0070f3,#001f3f);">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" loading="lazy">
+              </div>
+              <span class="skill-card-name">Next.js 14</span>
+              <div class="skill-card-bar"><div style="width:88%"></div></div>
+              <span class="skill-card-pct">88%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#3178c6,#001f3f);">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" loading="lazy">
+              </div>
+              <span class="skill-card-name">TypeScript</span>
+              <div class="skill-card-bar"><div style="width:85%"></div></div>
+              <span class="skill-card-pct">85%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#336791,#001f3f);">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy">
+              </div>
+              <span class="skill-card-name">PostgreSQL / PostGIS</span>
+              <div class="skill-card-bar"><div style="width:82%"></div></div>
+              <span class="skill-card-pct">82%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#2d3748,#000);">
+                <img src="https://www.prisma.io/images/apple-touch-icon.png" alt="Prisma ORM" loading="lazy">
+              </div>
+              <span class="skill-card-name">Prisma ORM</span>
+              <div class="skill-card-bar"><div style="width:84%"></div></div>
+              <span class="skill-card-pct">84%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#f38020,#1d1d1d);">
+                <img src="https://www.vectorlogo.zone/logos/cloudflare/cloudflare-icon.svg" alt="Cloudflare" loading="lazy">
+              </div>
+              <span class="skill-card-name">Cloudflare Pages/D1/R2</span>
+              <div class="skill-card-bar"><div style="width:86%"></div></div>
+              <span class="skill-card-pct">86%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#ffca28,#222);">
+                <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" loading="lazy">
+              </div>
+              <span class="skill-card-name">Firebase Auth</span>
+              <div class="skill-card-bar"><div style="width:83%"></div></div>
+              <span class="skill-card-pct">83%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#217346,#001f10);">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Microsoft_Office_Excel_%282019%E2%80%93present%29.svg" alt="MS Excel" loading="lazy">
+              </div>
+              <span class="skill-card-name">MS Excel (Advanced)</span>
+              <div class="skill-card-bar"><div style="width:94%"></div></div>
+              <span class="skill-card-pct">94%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#0f9d58,#01301c);">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Google_Sheets_2020_Logo.svg" alt="Google Sheets" loading="lazy">
+              </div>
+              <span class="skill-card-name">Google Sheets</span>
+              <div class="skill-card-bar"><div style="width:92%"></div></div>
+              <span class="skill-card-pct">92%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#f2c811,#222);">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" loading="lazy">
+              </div>
+              <span class="skill-card-name">Power BI / Looker</span>
+              <div class="skill-card-bar"><div style="width:90%"></div></div>
+              <span class="skill-card-pct">90%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#4479a1,#001122);">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL" loading="lazy">
+              </div>
+              <span class="skill-card-name">SQL / Reporting</span>
+              <div class="skill-card-bar"><div style="width:88%"></div></div>
+              <span class="skill-card-pct">88%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#3572A5,#1a1a2e);">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" loading="lazy">
+              </div>
+              <span class="skill-card-name">Python Scripting</span>
+              <div class="skill-card-bar"><div style="width:80%"></div></div>
+              <span class="skill-card-pct">80%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#764abc,#1a0033);">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" loading="lazy">
+              </div>
+              <span class="skill-card-name">React.js / Tailwind</span>
+              <div class="skill-card-bar"><div style="width:82%"></div></div>
+              <span class="skill-card-pct">82%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#00b4d8,#03045e);">
+                <i class="bi bi-robot" style="font-size:2rem;color:#fff;"></i>
+              </div>
+              <span class="skill-card-name">CRM Automation</span>
+              <div class="skill-card-bar"><div style="width:95%"></div></div>
+              <span class="skill-card-pct">95%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#e10098,#1a001a);">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/GraphQL_Logo.svg" alt="GraphQL" loading="lazy">
+              </div>
+              <span class="skill-card-name">REST APIs / GraphQL</span>
+              <div class="skill-card-bar"><div style="width:80%"></div></div>
+              <span class="skill-card-pct">80%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#181717,#444);">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" loading="lazy">
+              </div>
+              <span class="skill-card-name">Git / GitHub</span>
+              <div class="skill-card-bar"><div style="width:85%"></div></div>
+              <span class="skill-card-pct">85%</span>
+            </div>
+
+          </div>
+        </div><!-- /tab-technical -->
+
+        <!-- ── PROFESSIONAL / SOFT SKILLS ─────────────── -->
+        <div class="skills-tab-panel" id="tab-professional">
+          <div class="skill-cards-grid">
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#c0392b,#2c0000);">
+                <i class="bi bi-handshake-fill" style="font-size:2rem;color:#fff;"></i>
+              </div>
+              <span class="skill-card-name">Client Relationship Management</span>
+              <div class="skill-card-bar"><div style="width:97%"></div></div>
+              <span class="skill-card-pct">97%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#16213e,#0f3460);">
+                <i class="bi bi-diagram-3-fill" style="font-size:2rem;color:#e94560;"></i>
+              </div>
+              <span class="skill-card-name">Program Delivery &amp; Governance</span>
+              <div class="skill-card-bar"><div style="width:97%"></div></div>
+              <span class="skill-card-pct">97%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#1b4332,#081c15);">
+                <i class="bi bi-shield-check-fill" style="font-size:2rem;color:#52b788;"></i>
+              </div>
+              <span class="skill-card-name">Account Retention Strategy</span>
+              <div class="skill-card-bar"><div style="width:95%"></div></div>
+              <span class="skill-card-pct">95%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#7b2d8b,#2d0040);">
+                <i class="bi bi-people-fill" style="font-size:2rem;color:#da77f2;"></i>
+              </div>
+              <span class="skill-card-name">Cross-Functional Leadership</span>
+              <div class="skill-card-bar"><div style="width:94%"></div></div>
+              <span class="skill-card-pct">94%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#0077b6,#001529);">
+                <i class="bi bi-chat-quote-fill" style="font-size:2rem;color:#90e0ef;"></i>
+              </div>
+              <span class="skill-card-name">Consultative Advisory</span>
+              <div class="skill-card-bar"><div style="width:95%"></div></div>
+              <span class="skill-card-pct">95%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#b5451b,#3d1000);">
+                <i class="bi bi-megaphone-fill" style="font-size:2rem;color:#ffcba4;"></i>
+              </div>
+              <span class="skill-card-name">Stakeholder Communication</span>
+              <div class="skill-card-bar"><div style="width:96%"></div></div>
+              <span class="skill-card-pct">96%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#2b2d42,#0d0d0d);">
+                <i class="bi bi-exclamation-triangle-fill" style="font-size:2rem;color:#ef233c;"></i>
+              </div>
+              <span class="skill-card-name">Escalation &amp; Risk Management</span>
+              <div class="skill-card-bar"><div style="width:93%"></div></div>
+              <span class="skill-card-pct">93%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#003049,#001524);">
+                <i class="bi bi-journal-text" style="font-size:2rem;color:#fcbf49;"></i>
+              </div>
+              <span class="skill-card-name">SOP &amp; Process Documentation</span>
+              <div class="skill-card-bar"><div style="width:91%"></div></div>
+              <span class="skill-card-pct">91%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#1a535c,#081a1e);">
+                <i class="bi bi-lightbulb-fill" style="font-size:2rem;color:#4ecdc4;"></i>
+              </div>
+              <span class="skill-card-name">Strategic Problem Solving</span>
+              <div class="skill-card-bar"><div style="width:94%"></div></div>
+              <span class="skill-card-pct">94%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#2d6a4f,#081c15);">
+                <i class="bi bi-mortarboard-fill" style="font-size:2rem;color:#95d5b2;"></i>
+              </div>
+              <span class="skill-card-name">EdTech Program Management</span>
+              <div class="skill-card-bar"><div style="width:96%"></div></div>
+              <span class="skill-card-pct">96%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#6a0572,#1f0025);">
+                <i class="bi bi-graph-up-arrow" style="font-size:2rem;color:#e040fb;"></i>
+              </div>
+              <span class="skill-card-name">Revenue &amp; Renewal Operations</span>
+              <div class="skill-card-bar"><div style="width:92%"></div></div>
+              <span class="skill-card-pct">92%</span>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card-icon" style="background: linear-gradient(135deg,#023e8a,#001f6e);">
+                <i class="bi bi-translate" style="font-size:2rem;color:#90e0ef;"></i>
+              </div>
+              <span class="skill-card-name">Multilingual Communication</span>
+              <div class="skill-card-bar"><div style="width:90%"></div></div>
+              <span class="skill-card-pct">90%</span>
+            </div>
+
+          </div>
+        </div><!-- /tab-professional -->
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Philosophy & Leadership Section (Sunrise Landscape Banner) -->
+    <section id="philosophy" class="philosophy-section section dark-background">
+      <div class="container">
+        <div class="philosophy-content">
+          <span class="philosophy-tag"><i class="bi bi-compass"></i> Core Leadership Philosophy</span>
+          <h2 class="philosophy-title">"True client success and leadership aren't built in comfort zones — they are forged through resilience, focus, and navigating uncharted terrain."</h2>
+          <p class="philosophy-desc">
+            Whether climbing 2,200-meter mountain roads on a Royal Enfield Meteor 350 or transforming at-risk enterprise accounts into high-renewing advocates, the principle remains constant: anticipate the terrain, maintain strategic composure, and execute with disciplined consistency.
+          </p>
+
+          <div class="philosophy-pillars">
+            <div class="pillar-item">
+              <div class="pillar-icon"><i class="bi bi-shield-check"></i></div>
+              <div class="pillar-text">
+                <h4>Resilience Under Pressure</h4>
+                <p>Maintaining executive poise during critical client escalations and turnarounds, ensuring 95% retention.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon"><i class="bi bi-signpost-2"></i></div>
+              <div class="pillar-text">
+                <h4>Long-Range Vision</h4>
+                <p>Plotting proactive account roadmaps, forecasting risk triggers months ahead of renewal cycles.</p>
+              </div>
+            </div>
+
+            <div class="pillar-item">
+              <div class="pillar-icon"><i class="bi bi-graph-up-arrow"></i></div>
+              <div class="pillar-text">
+                <h4>Continuous Elevation</h4>
+                <p>Automating repetitive workflows by 95% to maximize high-touch strategic engagement that drives 97% CSAT.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="philosophy-cta">
+            <a href="#portfolio" class="hero-btn hero-btn-primary"><i class="bi bi-images"></i> Explore Portfolio &amp; Expeditions</a>
+            <a href="#contact" class="hero-btn hero-btn-outline"><i class="bi bi-envelope"></i> Get In Touch</a>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Philosophy Section -->
+
+    <!-- Work Details Section (Timeline Columns Format & Company Logos) -->
+    <section id="resume" class="resume-section section">
+
+      <div class="container section-title">
+        <h2>Work Details</h2>
+        <p>A comprehensive track record of client lifecycle management, operational automation, and measurable revenue retention across high-growth organizations.</p>
+        <div class="work-header-actions">
+          <a href="Mohammed_Ahmed_Resume.pdf" download class="hero-btn hero-btn-primary">
+            <i class="bi bi-file-earmark-pdf"></i> Download Official PDF
+          </a>
+          <a href="resume.html" target="_blank" class="hero-btn hero-btn-outline" style="border-color:#149ddd; color:#38bdf8;">
+            <i class="bi bi-box-arrow-up-right"></i> Open Print-Ready Web Resume
+          </a>
+        </div>
+      </div>
+
+      <div class="container">
+
+        <!-- 2-Column Timeline Grid -->
+        <div class="work-timeline-grid">
+
+          <!-- ══════ COLUMN 1: Senior Client Leadership (2020 – 2026) ══════ -->
+          <div class="work-col">
+            <div class="col-head">
+              <div class="col-head-left">
+                <div class="col-head-icon" style="background: linear-gradient(135deg, #0ea5e9, #0284c7);">
+                  <i class="bi bi-briefcase-fill"></i>
+                </div>
+                <div>
+                  <h3 class="col-title">Client Leadership &amp; EdTech</h3>
+                  <p class="col-desc">Enterprise Accounts &amp; Scaled Operations</p>
+                </div>
+              </div>
+              <span class="col-counter-pill"><i class="bi bi-clock-history"></i> 2020 – 2026</span>
+            </div>
+
+            <div class="work-timeline-track">
+
+              <!-- Item 1: iamneo.ai -->
+              <div class="work-timeline-card">
+                <div class="timeline-dot"></div>
+                <div class="work-card-header">
+                  <div class="work-logo-badge">
+                    <img src="assets/logos/iamneo.svg" alt="iamneo.ai logo" class="work-company-logo">
+                  </div>
+                  <span class="work-period-badge"><i class="bi bi-calendar3"></i> Mar 2025 – Aug 2026</span>
+                </div>
+
+                <div class="work-card-title-row">
+                  <h4 class="work-role-title">Client Relationship Manager</h4>
+                  <p class="work-company-name">
+                    <i class="bi bi-building"></i> <strong>Iamneo.ai</strong> &nbsp;·&nbsp; <i class="bi bi-geo-alt"></i> Hyderabad, India
+                  </p>
+                </div>
+
+                <div class="work-chips">
+                  <span class="work-chip"><i class="bi bi-mortarboard-fill"></i> 15,000+ Learners</span>
+                  <span class="work-chip"><i class="bi bi-award-fill"></i> 15 Enterprise Partners</span>
+                  <span class="work-chip"><i class="bi bi-check-circle-fill"></i> 97% Milestones On-Time</span>
+                  <span class="work-chip"><i class="bi bi-lightning-charge-fill"></i> 20% Faster Intake</span>
+                </div>
+
+                <ul class="work-bullets">
+                  <li>Managed IT upskilling and assessment programs for <strong>15 enterprise and academic partners</strong> across Andhra Pradesh and Telangana, supporting <strong>15,000+ learners</strong>.</li>
+                  <li>Coordinated requirements and deliverables across <strong>13 concurrent programs</strong>, hitting <strong>97% of milestones on schedule</strong>.</li>
+                  <li>Reduced learner onboarding turnaround time by streamlining intake and communication workflows, improving delivery speed by approximately <strong>20%</strong>.</li>
+                  <li>Maintained consistent client communication and progress reporting across 13 partner accounts.</li>
+                  <li>Redesigned project tracking process to consolidate scattered spreadsheets into a single reporting system, reducing missed-deadline incidents and improving cross-team visibility.</li>
+                </ul>
+
+                <div class="work-footer-tags">
+                  <span class="w-tag">Client Success</span>
+                  <span class="w-tag">IT Upskilling</span>
+                  <span class="w-tag">Program Delivery</span>
+                  <span class="w-tag">SLA Governance</span>
+                </div>
+              </div>
+
+              <!-- Item 2: Turito Inc. -->
+              <div class="work-timeline-card">
+                <div class="timeline-dot"></div>
+                <div class="work-card-header">
+                  <div class="work-logo-badge">
+                    <img src="assets/logos/turito.svg" alt="Turito logo" class="work-company-logo">
+                  </div>
+                  <span class="work-period-badge"><i class="bi bi-calendar3"></i> May 2024 – Feb 2025</span>
+                </div>
+
+                <div class="work-card-title-row">
+                  <h4 class="work-role-title">Relationship Manager</h4>
+                  <p class="work-company-name">
+                    <i class="bi bi-building"></i> <strong>Turito Inc.</strong> &nbsp;·&nbsp; <i class="bi bi-geo-alt"></i> Hyderabad, India
+                  </p>
+                </div>
+
+                <div class="work-chips">
+                  <span class="work-chip"><i class="bi bi-star-fill"></i> 97% CSAT</span>
+                  <span class="work-chip"><i class="bi bi-arrow-repeat"></i> 95% Retention Rate</span>
+                  <span class="work-chip"><i class="bi bi-gear-wide-connected"></i> CRM Automation</span>
+                  <span class="work-chip"><i class="bi bi-graph-up"></i> Account Expansion</span>
+                </div>
+
+                <ul class="work-bullets">
+                  <li>Managed client relationships across high-growth EdTech accounts, achieving <strong>97% satisfaction (CSAT)</strong> and sustaining a <strong>95% client retention rate</strong>.</li>
+                  <li>Implemented CRM-based workflow automation, reducing manual follow-up overhead and improving client communication consistency.</li>
+                  <li>Strengthened long-term enterprise partnerships through structured cadence check-ins and feedback-driven quarterly account reviews.</li>
+                  <li>Grew customer lifetime value (LTV) by identifying strategic upselling and cross-program expansion opportunities during client reviews.</li>
+                </ul>
+
+                <div class="work-footer-tags">
+                  <span class="w-tag">Account Retention</span>
+                  <span class="w-tag">CRM Automation</span>
+                  <span class="w-tag">QBR Cadence</span>
+                  <span class="w-tag">EdTech Tutoring</span>
+                </div>
+              </div>
+
+              <!-- Item 3: Vedantu Innovations -->
+              <div class="work-timeline-card">
+                <div class="timeline-dot"></div>
+                <div class="work-card-header">
+                  <div class="work-logo-badge">
+                    <img src="assets/logos/vedantu.svg" alt="Vedantu logo" class="work-company-logo">
+                  </div>
+                  <span class="work-period-badge"><i class="bi bi-calendar3"></i> Nov 2020 – Feb 2024</span>
+                </div>
+
+                <div class="work-card-title-row">
+                  <h4 class="work-role-title">Senior Student Account Manager</h4>
+                  <p class="work-company-name">
+                    <i class="bi bi-building"></i> <strong>Vedantu Innovations Pvt. Ltd</strong> &nbsp;·&nbsp; <i class="bi bi-geo-alt"></i> Hyderabad, India
+                  </p>
+                </div>
+
+                <div class="work-chips">
+                  <span class="work-chip"><i class="bi bi-person-check-fill"></i> 200+ Active Accounts</span>
+                  <span class="work-chip"><i class="bi bi-arrow-clockwise"></i> 95% Account Renewal</span>
+                  <span class="work-chip"><i class="bi bi-table"></i> Real-Time Dashboards</span>
+                  <span class="work-chip"><i class="bi bi-diagram-3-fill"></i> Cross-Team Sync</span>
+                </div>
+
+                <ul class="work-bullets">
+                  <li>Managed <strong>200+ active student accounts</strong>, tracking progress, engagement, and learning performance metrics.</li>
+                  <li>Achieved an industry-leading <strong>95% account renewal rate</strong> through proactive mentoring and consistent stakeholder engagement.</li>
+                  <li>Designed real-time reporting dashboards in Excel and Google Sheets, providing academic and leadership teams instant visibility into retention triggers.</li>
+                  <li>Coordinated seamlessly across academic, content, and engineering teams to ensure SLA delivery for 200+ concurrent accounts.</li>
+                </ul>
+
+                <div class="work-footer-tags">
+                  <span class="w-tag">Retention Strategy</span>
+                  <span class="w-tag">Account Governance</span>
+                  <span class="w-tag">Mentorship</span>
+                  <span class="w-tag">Analytics Dashboards</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- ══════ COLUMN 2: Enterprise Services & Early Career (2016 – 2020) ══════ -->
+          <div class="work-col">
+            <div class="col-head">
+              <div class="col-head-left">
+                <div class="col-head-icon" style="background: linear-gradient(135deg, #10b981, #059669);">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+                <div>
+                  <h3 class="col-title">Enterprise Services &amp; Advisory</h3>
+                  <p class="col-desc">Insurance Aggregation &amp; Global Support</p>
+                </div>
+              </div>
+              <span class="col-counter-pill"><i class="bi bi-clock-history"></i> 2016 – 2020</span>
+            </div>
+
+            <div class="work-timeline-track">
+
+              <!-- Item 4: Destination Insurance -->
+              <div class="work-timeline-card">
+                <div class="timeline-dot"></div>
+                <div class="work-card-header">
+                  <div class="work-logo-badge">
+                    <img src="assets/logos/destination.svg" alt="Destination Insurance logo" class="work-company-logo">
+                  </div>
+                  <span class="work-period-badge"><i class="bi bi-calendar3"></i> Nov 2019 – Oct 2020</span>
+                </div>
+
+                <div class="work-card-title-row">
+                  <h4 class="work-role-title">Web Aggregator</h4>
+                  <p class="work-company-name">
+                    <i class="bi bi-building"></i> <strong>Destination Insurance Web Aggregators</strong> &nbsp;·&nbsp; <i class="bi bi-geo-alt"></i> Hyderabad, India
+                  </p>
+                </div>
+
+                <div class="work-chips">
+                  <span class="work-chip"><i class="bi bi-star-fill"></i> 98% CSAT Score</span>
+                  <span class="work-chip"><i class="bi bi-shield-lock-fill"></i> Policy Advisory</span>
+                  <span class="work-chip"><i class="bi bi-graph-up-arrow"></i> Margin Growth</span>
+                  <span class="work-chip"><i class="bi bi-search"></i> Market Insights</span>
+                </div>
+
+                <ul class="work-bullets">
+                  <li>Maintained an exceptional <strong>98% customer satisfaction score</strong> while advising clients on complex insurance plans, coverage options, and claims protocols.</li>
+                  <li>Contributed directly to branch profit margin improvement through high service quality, policy renewals, and account retention.</li>
+                  <li>Educated clients on policy terms and claims procedures, ensuring transparency and reducing post-sale coverage disputes.</li>
+                  <li>Conducted competitive market research to identify service gaps, leading to process optimizations adopted across the advisory team.</li>
+                </ul>
+
+                <div class="work-footer-tags">
+                  <span class="w-tag">Insurance Aggregation</span>
+                  <span class="w-tag">Policy Advisory</span>
+                  <span class="w-tag">Claims Resolution</span>
+                  <span class="w-tag">Risk Assessment</span>
+                </div>
+              </div>
+
+              <!-- Item 5: Tata Business Support Services -->
+              <div class="work-timeline-card">
+                <div class="timeline-dot"></div>
+                <div class="work-card-header">
+                  <div class="work-logo-badge">
+                    <img src="assets/logos/tata.svg" alt="Tata logo" class="work-company-logo">
+                  </div>
+                  <span class="work-period-badge"><i class="bi bi-calendar3"></i> Apr 2016 – Apr 2018</span>
+                </div>
+
+                <div class="work-card-title-row">
+                  <h4 class="work-role-title">Customer Care Executive</h4>
+                  <p class="work-company-name">
+                    <i class="bi bi-building"></i> <strong>Tata Business Support Services Pvt. Ltd</strong> &nbsp;·&nbsp; <i class="bi bi-geo-alt"></i> Hyderabad, India
+                  </p>
+                </div>
+
+                <div class="work-chips">
+                  <span class="work-chip"><i class="bi bi-check2-all"></i> 90% FCR Rate</span>
+                  <span class="work-chip"><i class="bi bi-shield-fill-check"></i> Strict SLA Adherence</span>
+                  <span class="work-chip"><i class="bi bi-file-earmark-text-fill"></i> SOP Documentation</span>
+                </div>
+
+                <ul class="work-bullets">
+                  <li>Resolved <strong>90% of technical and billing issues on first contact (FCR)</strong>, substantially driving down repeat-ticket volume.</li>
+                  <li>Authored standard operating procedures (SOPs) and troubleshooting guides that were integrated into new-hire training workflows.</li>
+                  <li>Maintained 100% compliance with rigorous enterprise SLAs, call quality standards, and customer feedback guidelines.</li>
+                </ul>
+
+                <div class="work-footer-tags">
+                  <span class="w-tag">Tata Enterprise</span>
+                  <span class="w-tag">FCR Resolution</span>
+                  <span class="w-tag">SOP Authoring</span>
+                  <span class="w-tag">Customer Support</span>
+                </div>
+              </div>
+
+              <!-- Item 6: Executive Career Metrics Synthesis Card -->
+              <div class="work-timeline-card work-summary-card">
+                <div class="timeline-dot" style="background:#38bdf8;box-shadow:0 0 12px #38bdf8;"></div>
+                <div class="work-card-header">
+                  <div class="work-summary-icon">
+                    <i class="bi bi-trophy-fill"></i>
+                  </div>
+                  <span class="work-period-badge" style="background:rgba(56,189,248,0.15);color:#38bdf8;border-color:rgba(56,189,248,0.3);"><i class="bi bi-stars"></i> 7+ Years Track Record</span>
+                </div>
+
+                <div class="work-card-title-row">
+                  <h4 class="work-role-title" style="color:#38bdf8;">Career Impact &amp; Governance Matrix</h4>
+                  <p class="work-company-name">Core Competencies &amp; Quantified Achievements</p>
+                </div>
+
+                <div class="work-matrix-grid">
+                  <div class="matrix-box">
+                    <span class="matrix-val">97%</span>
+                    <span class="matrix-lbl">Milestone SLA Delivery</span>
+                  </div>
+                  <div class="matrix-box">
+                    <span class="matrix-val">95%+</span>
+                    <span class="matrix-lbl">Account Retention Rate</span>
+                  </div>
+                  <div class="matrix-box">
+                    <span class="matrix-val">15K+</span>
+                    <span class="matrix-lbl">Learners Supported</span>
+                  </div>
+                  <div class="matrix-box">
+                    <span class="matrix-val">95%</span>
+                    <span class="matrix-lbl">Workflow Automation</span>
+                  </div>
+                </div>
+
+                <p style="font-size:12.5px;color:#cbd5e1;line-height:1.55;margin:12px 0 10px;">
+                  Demonstrated expertise in high-stakes account governance, cross-functional engineering and content coordination, CRM workflow automation, and SLA adherence across EdTech, IT services, and web aggregation sectors.
+                </p>
+
+                <div class="work-footer-tags">
+                  <span class="w-tag" style="border-color:rgba(56,189,248,0.3);color:#38bdf8;">Client Retention</span>
+                  <span class="w-tag" style="border-color:rgba(56,189,248,0.3);color:#38bdf8;">Account Growth</span>
+                  <span class="w-tag" style="border-color:rgba(56,189,248,0.3);color:#38bdf8;">Process Automation</span>
+                  <span class="w-tag" style="border-color:rgba(56,189,248,0.3);color:#38bdf8;">Executive Cadence</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Download Action Card -->
+        <div class="resume-download-bar">
+          <div>
+            <h4>Want the full picture? Download the complete resume.</h4>
+            <p>Grab the ATS-formatted 2-page executive PDF or open the printable web version.</p>
+          </div>
+          <div class="resume-btn-group">
+            <a href="Mohammed_Ahmed_Resume.pdf" download class="hero-btn hero-btn-primary">
+              <i class="bi bi-file-earmark-pdf"></i> Download PDF Resume
+            </a>
+            <a href="resume.html" class="hero-btn hero-btn-outline" style="border-color:#149ddd; color:#38bdf8;">
+              <i class="bi bi-printer"></i> Printable Web Resume
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Work Details Section -->
+
+    <!-- ══════════════════════════════════════════════════
+         EDUCATION & CERTIFICATES SECTION (2 COLUMNS SIDE-BY-SIDE)
+    ═══════════════════════════════════════════════════ -->
+    <section id="education" class="edu-certs-section section">
+      <span id="certificates" class="section-anchor-offset"></span>
+
+      <div class="container section-title">
+        <h2>Education &amp; Certificates</h2>
+        <p>Academic milestones and verified industry certifications displayed side-by-side — view mark sheets, degree memos, and professional credentials.</p>
+      </div>
+
+      <div class="container">
+        <div class="edu-certs-row">
+
+          <!-- ── Left Column: Education ────────────────── -->
+          <div class="edu-col">
+            <div class="col-head">
+              <div class="col-head-left">
+                <div class="col-head-icon" style="background:linear-gradient(135deg,#0ea5e9,#0369a1);">
+                  <i class="bi bi-mortarboard-fill"></i>
+                </div>
+                <div>
+                  <h3 class="col-title">Education</h3>
+                  <p class="col-desc">Academic Qualifications &amp; Degrees</p>
+                </div>
+              </div>
+              <span class="col-counter-pill"><i class="bi bi-check-circle-fill"></i> 4 Milestones</span>
+            </div>
+
+            <div class="edu-timeline">
+
+              <!-- SSC Card -->
+              <div class="edu-card">
+                <div class="edu-card-left">
+                  <div class="edu-icon" style="background:linear-gradient(135deg,#f97316,#7c2d12);">
+                    <i class="bi bi-journal-bookmark-fill"></i>
+                  </div>
+                </div>
+                <div class="edu-card-body">
+                  <div class="edu-card-top">
+                    <span class="edu-badge">10th / SSC</span>
+                    <span class="edu-year-badge"><i class="bi bi-calendar3"></i> 2011</span>
+                  </div>
+                  <h4 class="edu-degree">Secondary School Certificate (SSC)</h4>
+                  <p class="edu-school"><i class="bi bi-building"></i> Board of Secondary Education, AP</p>
+                  <p class="edu-desc">Foundation schooling in Mathematics, Science, Social Studies, Languages &amp; Analytical thinking.</p>
+                  <div class="edu-actions">
+                    <a href="Education/SCC/SSC.pdf" target="_blank" class="edu-btn edu-btn-view">
+                      <i class="bi bi-eye"></i> View Certificate
+                    </a>
+                    <a href="Education/SCC/SSC.pdf" download class="edu-btn edu-btn-download">
+                      <i class="bi bi-download"></i> Download
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Intermediate Card -->
+              <div class="edu-card">
+                <div class="edu-card-left">
+                  <div class="edu-icon" style="background:linear-gradient(135deg,#8b5cf6,#3b0764);">
+                    <i class="bi bi-book-half"></i>
+                  </div>
+                </div>
+                <div class="edu-card-body">
+                  <div class="edu-card-top">
+                    <span class="edu-badge">12th / Intermediate</span>
+                    <span class="edu-year-badge"><i class="bi bi-calendar3"></i> 2013</span>
+                  </div>
+                  <h4 class="edu-degree">Intermediate (MPC)</h4>
+                  <p class="edu-school"><i class="bi bi-building"></i> Board of Intermediate Education, Telangana</p>
+                  <p class="edu-desc">Mathematics, Physics, and Chemistry discipline with strong quantitative problem-solving focus.</p>
+                  <div class="edu-actions">
+                    <a href="Education/Intermadiate/Intermediate.pdf" target="_blank" class="edu-btn edu-btn-view">
+                      <i class="bi bi-eye"></i> View Certificate
+                    </a>
+                    <a href="Education/Intermadiate/Intermediate.pdf" download class="edu-btn edu-btn-download">
+                      <i class="bi bi-download"></i> Download
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- B.Sc. Card -->
+              <div class="edu-card">
+                <div class="edu-card-left">
+                  <div class="edu-icon" style="background:linear-gradient(135deg,#0ea5e9,#0c4a6e);">
+                    <i class="bi bi-mortarboard-fill"></i>
+                  </div>
+                </div>
+                <div class="edu-card-body">
+                  <div class="edu-card-top">
+                    <span class="edu-badge">Bachelor's Degree</span>
+                    <span class="edu-year-badge"><i class="bi bi-calendar3"></i> 2013 – 2016</span>
+                  </div>
+                  <h4 class="edu-degree">Bachelor of Science — B.Sc. (Maths &amp; CS)</h4>
+                  <p class="edu-school"><i class="bi bi-building"></i> Anwar-ul-Uloom College &nbsp;·&nbsp; Osmania University</p>
+                  <p class="edu-desc">Double major in Mathematics &amp; Computer Science. Core foundation in algorithms, statistics &amp; software principles.</p>
+                  <div class="edu-actions">
+                    <a href="Education/Anwar-Ul-loom/Degree long memo-1.pdf" target="_blank" class="edu-btn edu-btn-view">
+                      <i class="bi bi-eye"></i> View Memo
+                    </a>
+                    <a href="Education/Anwar-Ul-loom/Deccencollege.pdf" target="_blank" class="edu-btn edu-btn-view">
+                      <i class="bi bi-file-earmark-text"></i> College Cert
+                    </a>
+                    <a href="Education/Anwar-Ul-loom/TC and Bonafid.pdf" target="_blank" class="edu-btn edu-btn-download">
+                      <i class="bi bi-download"></i> TC &amp; Bonafide
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- MCA Card -->
+              <div class="edu-card">
+                <div class="edu-card-left">
+                  <div class="edu-icon" style="background:linear-gradient(135deg,#10b981,#064e3b);">
+                    <i class="bi bi-pc-display-horizontal"></i>
+                  </div>
+                </div>
+                <div class="edu-card-body">
+                  <div class="edu-card-top">
+                    <span class="edu-badge">Post-Graduate</span>
+                    <span class="edu-year-badge"><i class="bi bi-calendar3"></i> 2017 – 2020</span>
+                  </div>
+                  <h4 class="edu-degree">Master of Computer Applications (MCA)</h4>
+                  <p class="edu-school"><i class="bi bi-building"></i> Deccan College of Eng. &amp; Tech. &nbsp;·&nbsp; Osmania Univ.</p>
+                  <p class="edu-desc">Postgraduate program covering software engineering, relational databases, client-server models, and system design.</p>
+                  <div class="edu-actions">
+                    <a href="Education/MCA/MCA Long Memo.pdf" target="_blank" class="edu-btn edu-btn-view">
+                      <i class="bi bi-eye"></i> Long Memo
+                    </a>
+                    <a href="Education/MCA/New Doc 04-12-2022 05.17(1).pdf" target="_blank" class="edu-btn edu-btn-view">
+                      <i class="bi bi-file-earmark-text"></i> Provisional
+                    </a>
+                    <a href="Education/MCA/MCA Long Memo.pdf" download class="edu-btn edu-btn-download">
+                      <i class="bi bi-download"></i> Download
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- ── Right Column: Certificates ───────────── -->
+          <div class="certs-col">
+            <div class="col-head">
+              <div class="col-head-left">
+                <div class="col-head-icon" style="background:linear-gradient(135deg,#10b981,#047857);">
+                  <i class="bi bi-patch-check-fill"></i>
+                </div>
+                <div>
+                  <h3 class="col-title">Certifications</h3>
+                  <p class="col-desc">Professional Accreditations &amp; Licenses</p>
+                </div>
+              </div>
+              <span class="col-counter-pill"><i class="bi bi-shield-check"></i> 6 Verified</span>
+            </div>
+
+            <div class="cert-cards-subgrid">
+
+              <!-- Reveal 11 Accelerator -->
+              <div class="cert-card" onclick="openCertModal('Education/Certificates/E-discovery/certificate-Reveal 11.jpg','Reveal 11 – Accelerator')">
+                <div class="cert-thumb">
+                  <img src="Education/Certificates/E-discovery/certificate-Reveal 11.jpg" alt="Reveal 11 Accelerator" loading="lazy">
+                  <div class="cert-overlay"><i class="bi bi-zoom-in"></i> View</div>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-badge-row">
+                    <span class="cert-tag">eDiscovery</span>
+                  </div>
+                  <h5>Reveal 11 – Accelerator</h5>
+                  <p class="cert-org"><i class="bi bi-award"></i> Brainspace (Reveal)</p>
+                  <p class="cert-date"><i class="bi bi-calendar3"></i> Oct 18, 2022</p>
+                  <div class="cert-actions">
+                    <button onclick="event.stopPropagation();openCertModal('Education/Certificates/E-discovery/certificate-Reveal 11.jpg','Reveal 11 – Accelerator')" class="cert-btn cert-btn-view">
+                      <i class="bi bi-eye"></i> View
+                    </button>
+                    <a href="Education/Certificates/E-discovery/4wkam4vy_1666785457006.pdf" download onclick="event.stopPropagation()" class="cert-btn cert-btn-dl">
+                      <i class="bi bi-download"></i> PDF
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Reveal Reviewer & Data Processing -->
+              <div class="cert-card" onclick="openCertModal('Education/Certificates/E-discovery/certificate-Reveal 11.jpg','Reveal Reviewer &amp; Data Processing')">
+                <div class="cert-thumb">
+                  <img src="Education/Certificates/E-discovery/certificate-Reveal 11.jpg" alt="Reveal Reviewer" loading="lazy">
+                  <div class="cert-overlay"><i class="bi bi-zoom-in"></i> View</div>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-badge-row">
+                    <span class="cert-tag">Analytics</span>
+                  </div>
+                  <h5>Reveal Reviewer &amp; Processing</h5>
+                  <p class="cert-org"><i class="bi bi-award"></i> Brainspace (Reveal)</p>
+                  <p class="cert-date"><i class="bi bi-calendar3"></i> Issued: 2022</p>
+                  <div class="cert-actions">
+                    <a href="Education/Certificates/E-discovery/w1dae4ig_1666650754814.pdf" target="_blank" onclick="event.stopPropagation()" class="cert-btn cert-btn-view">
+                      <i class="bi bi-eye"></i> View PDF
+                    </a>
+                    <a href="Education/Certificates/E-discovery/w1dae4ig_1666650754814.pdf" download onclick="event.stopPropagation()" class="cert-btn cert-btn-dl">
+                      <i class="bi bi-download"></i> PDF
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Walmart Vendor InfoSec -->
+              <div class="cert-card" onclick="openCertModal('Education/Certificates/Intouch/Capture.PNG','Walmart – Vendor InfoSec Fundamentals')">
+                <div class="cert-thumb">
+                  <img src="Education/Certificates/Intouch/Capture.PNG" alt="Walmart InfoSec Certificate" loading="lazy">
+                  <div class="cert-overlay"><i class="bi bi-zoom-in"></i> View</div>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-badge-row">
+                    <span class="cert-tag">InfoSec</span>
+                  </div>
+                  <h5>Vendor InfoSec Fundamentals</h5>
+                  <p class="cert-org"><i class="bi bi-award"></i> Walmart Supplier Academy</p>
+                  <p class="cert-date"><i class="bi bi-calendar3"></i> Aug 4, 2023</p>
+                  <div class="cert-actions">
+                    <button onclick="event.stopPropagation();openCertModal('Education/Certificates/Intouch/Capture.PNG','Walmart – Vendor InfoSec Fundamentals')" class="cert-btn cert-btn-view">
+                      <i class="bi bi-eye"></i> View
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Python Fundamentals -->
+              <div class="cert-card" onclick="openCertModal('Education/Certificates/07ljuj3j_1695519218690.pdf','Python Fundamentals – Great Learning')">
+                <div class="cert-thumb cert-thumb-pdf">
+                  <div class="cert-pdf-icon"><i class="bi bi-file-earmark-pdf-fill"></i></div>
+                  <div class="cert-overlay"><i class="bi bi-zoom-in"></i> View</div>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-badge-row">
+                    <span class="cert-tag">Programming</span>
+                  </div>
+                  <h5>Python Fundamentals</h5>
+                  <p class="cert-org"><i class="bi bi-award"></i> Great Learning Academy</p>
+                  <p class="cert-date"><i class="bi bi-calendar3"></i> Issued: 2023</p>
+                  <div class="cert-actions">
+                    <a href="Education/Certificates/07ljuj3j_1695519218690.pdf" target="_blank" onclick="event.stopPropagation()" class="cert-btn cert-btn-view">
+                      <i class="bi bi-eye"></i> View PDF
+                    </a>
+                    <a href="Education/Certificates/07ljuj3j_1695519218690.pdf" download onclick="event.stopPropagation()" class="cert-btn cert-btn-dl">
+                      <i class="bi bi-download"></i> PDF
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Civil Defence Training -->
+              <div class="cert-card" onclick="openCertModal('Education/Certificates/1 002.jpg','Civil Defence Volunteers Course – Govt. of Andhra Pradesh')">
+                <div class="cert-thumb">
+                  <img src="Education/Certificates/1 002.jpg" alt="Civil Defence Training Letter" loading="lazy">
+                  <div class="cert-overlay"><i class="bi bi-zoom-in"></i> View</div>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-badge-row">
+                    <span class="cert-tag">Leadership</span>
+                  </div>
+                  <h5>Civil Defence Volunteers Course</h5>
+                  <p class="cert-org"><i class="bi bi-award"></i> Govt. of AP – Police Dept.</p>
+                  <p class="cert-date"><i class="bi bi-calendar3"></i> Sep 14–19, 2015</p>
+                  <div class="cert-actions">
+                    <button onclick="event.stopPropagation();openCertModal('Education/Certificates/1 002.jpg','Civil Defence Volunteers Course')" class="cert-btn cert-btn-view">
+                      <i class="bi bi-eye"></i> View
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Google Analytics -->
+              <div class="cert-card">
+                <div class="cert-thumb cert-thumb-pdf" style="background:linear-gradient(135deg,#1e3a8a,#065f46);">
+                  <div class="cert-pdf-icon" style="color:#60a5fa;"><i class="bi bi-google"></i></div>
+                </div>
+                <div class="cert-info">
+                  <div class="cert-badge-row">
+                    <span class="cert-tag">Analytics</span>
+                  </div>
+                  <h5>Google Analytics Certification</h5>
+                  <p class="cert-org"><i class="bi bi-award"></i> Skillshop (Google)</p>
+                  <p class="cert-date"><i class="bi bi-calendar3"></i> Verified Credential</p>
+                  <div class="cert-actions">
+                    <a href="https://skillshop.credential.net/" target="_blank" class="cert-btn cert-btn-view">
+                      <i class="bi bi-box-arrow-up-right"></i> Verify Online
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── Certificate Lightbox Modal ─────────────── -->
+      <div id="certModal" class="cert-modal" onclick="closeCertModal()">
+        <div class="cert-modal-box" onclick="event.stopPropagation()">
+          <button class="cert-modal-close" onclick="closeCertModal()"><i class="bi bi-x-lg"></i></button>
+          <p class="cert-modal-title" id="certModalTitle"></p>
+          <img id="certModalImg" src="" alt="" style="display:none;max-width:100%;border-radius:10px;">
+          <iframe id="certModalPdf" src="" style="display:none;width:100%;height:75vh;border:none;border-radius:10px;"></iframe>
+        </div>
+      </div>
+
+    </section><!-- /Education & Certificates Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <div class="container section-title">
+        <h2>Portfolio</h2>
+        <p>Featured career initiatives, automated CRM frameworks, and program delivery systems.</p>
+      </div>
+
+      <div class="container">
+        
+        <div class="portfolio-filter-wrapper">
+          <ul class="portfolio-filters">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter="software">Full-Stack Systems</li>
+            <li data-filter="delivery">Program Delivery &amp; CRM</li>
+            <li data-filter="data">Data &amp; Retention</li>
+            <li data-filter="expeditions">Strategy &amp; Leadership</li>
+          </ul>
+        </div>
+
+        <div class="portfolio-grid">
+          
+          <!-- Project 1 (Personal Project: PCB) -->
+          <div class="portfolio-card" data-category="software">
+            <div class="portfolio-img-wrap">
+              <img src="assets/project-pcb.svg" alt="PCB PC Bazaar Marketplace" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-shield-check"></i> Escrow Marketplace</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Full-Stack Project • Founder &amp; Architect</span>
+              <h4>PCB – PC Bazaar: P2P Classifieds &amp; Escrow Marketplace</h4>
+              <p>Built a marketplace for India's PC-building community combining local pickup with nationwide courier escrow. Architected two fulfillment flows: local pickup with masked contact reveal and safe-swap points, and courier escrow with Cashfree Nodal Escrow (48-hour buyer inspection window). Integrated Shiprocket API and video-based dispute verification.</p>
+              <div class="portfolio-metric">
+                <strong>Architecture:</strong> Next.js 14, TypeScript, Prisma, PostgreSQL + PostGIS (radius search), Cashfree Escrow, Cloudflare Pages/R2/Turnstile, Firebase Auth.
+              </div>
+              <div class="portfolio-tags">
+                <span>Next.js 14</span>
+                <span>TypeScript</span>
+                <span>Prisma ORM</span>
+                <span>PostgreSQL / PostGIS</span>
+                <span>Cashfree Escrow</span>
+                <span>Cloudflare R2</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="https://github.com/ahmedmohammed8694/PCB" target="_blank" rel="noopener" class="btn-detail">
+                  <i class="bi bi-github"></i> GitHub Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 (Personal Project: Midnight Stories) -->
+          <div class="portfolio-card" data-category="software">
+            <div class="portfolio-img-wrap">
+              <img src="assets/project-midnight.svg" alt="Midnight Stories Platform" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-moon-stars"></i> Live Platform</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Full-Stack Project • Live Cloud Platform</span>
+              <h4>Midnight Stories: Anonymous Peer-Support &amp; Digital Library</h4>
+              <p>Designed and deployed an anonymous peer-support story-sharing platform with a categorized digital book library spanning Education (CS, Engineering, Mathematics, Competitive Exams) and Naval topics. Directed AI coding agents (Antigravity), reviewed code output, and engineered backend on Cloudflare Pages Functions with D1 SQL and R2 storage.</p>
+              <div class="portfolio-metric">
+                <strong>Live System:</strong> User Auth, story submission &amp; sort engines (Newest, Most Liked, Discussed), book uploads, crisis resources, and Cloudflare D1 SQL.
+              </div>
+              <div class="portfolio-tags">
+                <span>Cloudflare Pages</span>
+                <span>Cloudflare D1 SQL</span>
+                <span>Cloudflare R2</span>
+                <span>AI Architecture</span>
+                <span>Full-Stack</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="https://midnightstories.dpdns.org" target="_blank" rel="noopener" class="btn-detail">
+                  <i class="bi bi-box-arrow-up-right"></i> Live Platform
+                </a>
+                <a href="https://github.com/ahmedmohammed8694/Mid-Night-stories-Logins" target="_blank" rel="noopener" class="btn-detail" style="border-color:#334155; color:#334155;">
+                  <i class="bi bi-github"></i> GitHub Repo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 (Iamneo.ai) -->
+          <div class="portfolio-card" data-category="delivery">
+            <div class="portfolio-img-wrap">
+              <img src="assets/project-upskilling.svg" alt="Enterprise IT Upskilling Delivery" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-mortarboard"></i> 15,000+ Learners</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Iamneo.ai • Client Relationship Manager</span>
+              <h4>15-Partner Enterprise IT Upskilling &amp; Assessment Pipeline</h4>
+              <p>Managed IT upskilling and assessment programs for 15 enterprise and academic partners across Andhra Pradesh and Telangana, supporting 15,000+ learners. Coordinated requirements and deliverables across 13 concurrent programs, hitting 97% of milestones on schedule.</p>
+              <div class="portfolio-metric">
+                <strong>Impact:</strong> 15,000+ learners supported, 97% milestone hit rate, 20% faster intake delivery, consolidated single-system reporting.
+              </div>
+              <div class="portfolio-tags">
+                <span>Program Governance</span>
+                <span>Milestone Tracking</span>
+                <span>15 Partners</span>
+                <span>13 Programs</span>
+                <span>SLA Adherence</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="#resume" class="btn-detail">
+                  <i class="bi bi-file-earmark-text"></i> View Milestones
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 (Turito Inc.) -->
+          <div class="portfolio-card" data-category="delivery">
+            <div class="portfolio-img-wrap">
+              <img src="assets/project-crm.svg" alt="CRM Automation Engine" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-gear"></i> 95% Automated</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Turito Inc. • Relationship Manager</span>
+              <h4>International CRM Workflow Automation &amp; Account Retention</h4>
+              <p>Managed client relationships across EdTech accounts, achieving 97% satisfaction and 95% client retention. Implemented CRM-based workflow automation, reducing manual follow-up work, improving response consistency, and driving account expansion.</p>
+              <div class="portfolio-metric">
+                <strong>Impact:</strong> 97% CSAT, 95% retention rate, automated follow-up sequences, upsell expansion.
+              </div>
+              <div class="portfolio-tags">
+                <span>CRM Automation</span>
+                <span>Trigger Sequences</span>
+                <span>QBR Reviews</span>
+                <span>Account Expansion</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="#resume" class="btn-detail">
+                  <i class="bi bi-file-earmark-text"></i> View Milestones
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 (Vedantu) -->
+          <div class="portfolio-card" data-category="data">
+            <div class="portfolio-img-wrap">
+              <img src="assets/project-dashboard.svg" alt="Predictive Retention Dashboard" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-bar-chart"></i> 95% Renewals</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Vedantu Innovations • Senior Student Account Manager</span>
+              <h4>200+ Account Predictive Retention &amp; Reporting System</h4>
+              <p>Managed 200+ active student accounts, tracking progress, engagement, and performance metrics. Designed reporting dashboards in Excel and Google Sheets, giving academic and content teams real-time visibility into student outcomes and keeping delivery on track.</p>
+              <div class="portfolio-metric">
+                <strong>Impact:</strong> 95% account renewal rate, real-time KPI visibility, multi-team delivery coordination.
+              </div>
+              <div class="portfolio-tags">
+                <span>MS Excel</span>
+                <span>Google Sheets</span>
+                <span>Health Scoring</span>
+                <span>Churn Prevention</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="#resume" class="btn-detail">
+                  <i class="bi bi-file-earmark-text"></i> View Milestones
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 (Destination Insurance) -->
+          <div class="portfolio-card" data-category="delivery data">
+            <div class="portfolio-img-wrap">
+              <img src="assets/project-insurance.svg" alt="Insurance Advisory Workflow" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-shield"></i> 98% CSAT</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Destination Insurance • Web Aggregator</span>
+              <h4>Consultative Insurance Advisory &amp; Claims Guidance</h4>
+              <p>Maintained 98% customer satisfaction while advising clients on insurance plans, coverage, and claims. Contributed to profit margin improvement for the branch through service quality and client retention while identifying service gaps through market research.</p>
+              <div class="portfolio-metric">
+                <strong>Impact:</strong> 98% CSAT, branch profit margin improvement, reduced coverage disputes.
+              </div>
+              <div class="portfolio-tags">
+                <span>Consultative Advisory</span>
+                <span>Claims Handling</span>
+                <span>Market Research</span>
+                <span>Client Retention</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="#resume" class="btn-detail">
+                  <i class="bi bi-file-earmark-text"></i> View Milestones
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 7 (Mountain Ascent) -->
+          <div class="portfolio-card" data-category="expeditions">
+            <div class="portfolio-img-wrap">
+              <img src="assets/scenic-summit.jpg" alt="High-Altitude Summit 2,200m" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-geo-alt"></i> Western Ghats • 2,200m</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Mountain Summit • Strategic Leadership</span>
+              <h4>High-Altitude Expedition: Strategic Perspective &amp; Clarity</h4>
+              <p>Solo mountain ascent to 2,200 meters elevation in the Western Ghats. Reaching this peak reinforced the power of disciplined pacing, navigating complex terrain, and maintaining 360-degree clarity amidst high-stakes environments.</p>
+              <div class="portfolio-metric">
+                <strong>Mindset:</strong> 2,200m Summit Reached • Calm Composure in High-Stakes Environments.
+              </div>
+              <div class="portfolio-tags">
+                <span>High Altitude</span>
+                <span>Strategic Leadership</span>
+                <span>Clarity</span>
+                <span>Discipline</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="assets/scenic-summit.jpg" class="btn-detail js-open-photo" data-img="assets/scenic-summit.jpg" data-caption="High-Altitude Summit (2,200m) • Mountain Ascent &amp; Strategic Perspective">
+                  <i class="bi bi-arrows-fullscreen"></i> View High-Res
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 8 (Touring) -->
+          <div class="portfolio-card" data-category="expeditions">
+            <div class="portfolio-img-wrap">
+              <img src="assets/scenic-touring.jpg" alt="Cross-Country Touring Expedition" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-compass"></i> Long-Distance Touring</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Long-Range Route Planning • Operational Agility</span>
+              <h4>Cross-Country Touring: Long-Range Planning &amp; Tenacity</h4>
+              <p>Long-distance motorcycle journey across mountain roads, steep hairpin passes, and diverse terrains. Demands meticulous route planning, contingency readiness, mechanical awareness, and real-time adaptability.</p>
+              <div class="portfolio-metric">
+                <strong>Impact:</strong> 1,000+ km Mountain Tour • Zero-Breakdown Route Execution.
+              </div>
+              <div class="portfolio-tags">
+                <span>Route Planning</span>
+                <span>Contingency Readiness</span>
+                <span>Agility</span>
+                <span>Tenacity</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="assets/scenic-touring.jpg" class="btn-detail js-open-photo" data-img="assets/scenic-touring.jpg" data-caption="Mountain Highway Touring • Long-Range Planning &amp; Agility">
+                  <i class="bi bi-arrows-fullscreen"></i> View High-Res
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 9 (Leadership Strategy) -->
+          <div class="portfolio-card" data-category="expeditions retention">
+            <div class="portfolio-img-wrap">
+              <img src="assets/scenic-strategy.jpg" alt="Resilience Framework" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-award"></i> Core Ethos</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Leadership Mindset • Professional Ethos</span>
+              <h4>The 'Resilient' Framework in Enterprise Account Turnaround</h4>
+              <p>Whether navigating tough physical terrain or steering an at-risk enterprise account away from churn, the ethos is identical: stay grounded, diagnose root causes without panic, and execute systematically.</p>
+              <div class="portfolio-metric">
+                <strong>Record:</strong> Maintained 95% Account Retention across 300+ Active Accounts.
+              </div>
+              <div class="portfolio-tags">
+                <span>Account Turnaround</span>
+                <span>Composure</span>
+                <span>Executive Presence</span>
+                <span>Retention</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="assets/scenic-strategy.jpg" class="btn-detail js-open-photo" data-img="assets/scenic-strategy.jpg" data-caption="Resilient Mindset • Focus, Grit &amp; Strategic Poise">
+                  <i class="bi bi-arrows-fullscreen"></i> View High-Res
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 10 (Alpine Reservoir) -->
+          <div class="portfolio-card" data-category="expeditions">
+            <div class="portfolio-img-wrap">
+              <img src="assets/scenic-reservoir.jpg" alt="Alpine Reservoir Exploration" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-water"></i> High-Altitude Lake</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Exploration &amp; Poise • Western Ghats</span>
+              <h4>Equilibrium &amp; Strategic Calm Under Pressure</h4>
+              <p>Pausing along the secluded mountain reservoir edge after hours of mountain riding. Demonstrates the importance of equilibrium, mental clarity, and reflective balance between high-intensity operational sprints.</p>
+              <div class="portfolio-metric">
+                <strong>Equilibrium:</strong> 97% CSAT Sustained Through Calm, Empathetic Stakeholder Support.
+              </div>
+              <div class="portfolio-tags">
+                <span>Calm Under Pressure</span>
+                <span>Strategic Balance</span>
+                <span>Stakeholder Empathy</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="assets/scenic-reservoir.jpg" class="btn-detail js-open-photo" data-img="assets/scenic-reservoir.jpg" data-caption="Mountain Reservoir &amp; Forest Pass • Calm Focus in Changing Conditions">
+                  <i class="bi bi-arrows-fullscreen"></i> View High-Res
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section light-background">
+
+      <div class="container section-title">
+        <h2>Services</h2>
+        <p>End-to-end expertise in scaling customer success, protecting recurring revenue, and optimizing workflows.</p>
+      </div>
+
+      <div class="container">
+        <div class="services-grid">
+
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-briefcase"></i></div>
+            <h4>End-to-End Client Lifecycle</h4>
+            <p>From seamless onboarding to adoption, retention, and renewal, ensuring predictable milestones and exceptional customer health.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-gear-wide-connected"></i></div>
+            <h4>CRM Workflow Automation</h4>
+            <p>Architecting custom triggers, pipelines, and automated templates that cut manual operational tasks by up to 95%.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-shield-check"></i></div>
+            <h4>Churn Prevention &amp; Recovery</h4>
+            <p>Deploying early-warning churn indicators and targeted intervention campaigns to safeguard ARR and sustain 95%+ retention.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-graph-up-arrow"></i></div>
+            <h4>Executive QBRs &amp; Upselling</h4>
+            <p>Facilitating structured Quarterly Business Reviews that demonstrate ROI, deepen partnerships, and surface high-margin expansion opportunities.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-kanban"></i></div>
+            <h4>Enterprise Delivery Coordination</h4>
+            <p>Milestone-driven project management across product, engineering, content, and client stakeholders with rigorous SLA adherence.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon"><i class="bi bi-bar-chart-line"></i></div>
+            <h4>KPI Dashboards &amp; Analytics</h4>
+            <p>Developing real-time performance tracking in Excel and Google Sheets to give leadership unambiguous visibility into account health.</p>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <div class="container section-title">
+        <h2>Contact</h2>
+        <p>Let's connect to discuss Customer Success leadership, Client Relationship Management, or CRM operations opportunities.</p>
+      </div>
+
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Left Info Column -->
+          <div class="info-wrap">
+            
+            <div class="info-item">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <h3>Location</h3>
+                <p>4-11-130/4 MM Pahadi, Attapur, Rajendranagar, Hyderabad, 500048, India</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="bi bi-telephone"></i>
+              <div>
+                <h3>Call / WhatsApp</h3>
+                <p>+91 9014008694<br>+91 8686871994</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:mdahmed08061994@gmail.com">mdahmed08061994@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="bi bi-linkedin"></i>
+              <div>
+                <h3>LinkedIn</h3>
+                <p><a href="https://www.linkedin.com/in/ahmed8694" target="_blank" rel="noopener">linkedin.com/in/ahmed8694</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="bi bi-github"></i>
+              <div>
+                <h3>GitHub</h3>
+                <p><a href="https://github.com/ahmedmohammed8694" target="_blank" rel="noopener">github.com/ahmedmohammed8694</a></p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Form Column -->
+          <div class="contact-form-wrap">
+            <form id="contact-form">
+              <div class="form-feedback" id="form-feedback"></div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name-field">Your Name</label>
+                  <input type="text" name="name" id="name-field" class="form-control" placeholder="e.g. Sarah Jenkins" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="email-field">Your Email</label>
+                  <input type="email" class="form-control" name="email" id="email-field" placeholder="sarah@company.com" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject-field">Subject</label>
+                <input type="text" class="form-control" name="subject" id="subject-field" placeholder="Role Opportunity / Consultation" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message-field">Message</label>
+                <textarea class="form-control" name="message" id="message-field" rows="6" placeholder="Tell me about your team, retention goals, or open position..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-send">Send Message</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main><!-- /Main -->
+
+  <!-- Footer -->
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="container">
+      <p>&copy; 2026 <strong><span>Mohammed Ahmed</span></strong>. All Rights Reserved.</p>
+      <p style="font-size: 13px; margin-top: 4px; color: #94a3b8;">
+        Customized from the iconic <strong>iPortfolio</strong> template with authentic styling, responsive navigation, and performance engineering.
       </p>
-    </section>
-
-    <!-- Core Competencies / Skills -->
-    <section class="section" aria-labelledby="skills-title">
-      <h2 id="skills-title" class="section-title">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-        Core Competencies & Tools
-      </h2>
-      <div class="skills-container">
-        <div class="skill-category">
-          <div class="skill-cat-title">Client Lifecycle & Strategy</div>
-          <div class="skill-tags">
-            <span class="tag tag-accent">Client Retention (95%)</span>
-            <span class="tag tag-accent">Onboarding & Activation</span>
-            <span class="tag">Account Renewals & Expansion</span>
-            <span class="tag">Quarterly Business Reviews (QBRs)</span>
-            <span class="tag">At-Risk Account Identification</span>
-            <span class="tag">Stakeholder Alignment</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <div class="skill-cat-title">CRM & Workflow Automation</div>
-          <div class="skill-tags">
-            <span class="tag tag-accent">CRM Workflow Automation</span>
-            <span class="tag">Pipeline Routing & Triggers</span>
-            <span class="tag">Template Standardization</span>
-            <span class="tag">SLA & Escalation Protocol</span>
-            <span class="tag">Knowledge Base / Process SOPs</span>
-          </div>
-        </div>
-        <div class="skill-category">
-          <div class="skill-cat-title">Analytics & Technical Stack</div>
-          <div class="skill-tags">
-            <span class="tag tag-accent">MS Excel / Google Sheets</span>
-            <span class="tag">KPI Dashboards & Health Scoring</span>
-            <span class="tag">Data-Driven Reporting</span>
-            <span class="tag">Python (Fundamentals)</span>
-            <span class="tag">Product Feedback Loops</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Professional Experience -->
-    <section class="section" aria-labelledby="experience-title">
-      <h2 id="experience-title" class="section-title">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
-        Professional Experience
-      </h2>
-      
-      <div class="timeline">
-
-        <!-- iamneo -->
-        <article class="timeline-item">
-          <div class="job-header">
-            <div class="job-title-company">
-              Client Relationship Specialist • <span class="company-name">iamneo</span> <span style="font-weight:400; color:var(--text-light);">(Formerly Examly)</span>
-            </div>
-            <div class="job-meta">
-              <span>March 2025 – August 2026</span>
-              <span class="location-tag">• Hyderabad, India</span>
-            </div>
-          </div>
-          <ul class="bullet-list">
-            <li>Directed end-to-end program delivery of specialized IT upskilling and technical assessments for <strong>10+ enterprise and academic clients</strong> nationwide, curtailing delivery timelines by <strong>20%</strong> through structured project coordination.</li>
-            <li>Aligned multi-disciplinary product, content, and engineering teams to milestone-driven roadmaps, ensuring consistent on-time project execution across concurrent client engagements.</li>
-            <li>Re-architected learner onboarding and engagement funnels, elevating course completion metrics by <strong>~15%</strong> and dramatically improving progress transparency for leadership.</li>
-            <li>Instituted standardized tracking frameworks and handoff documentations, reducing inter-departmental handoff errors by <strong>30%</strong> and accelerating issue turnaround times.</li>
-          </ul>
-        </article>
-
-        <!-- Turito Inc. -->
-        <article class="timeline-item">
-          <div class="job-header">
-            <div class="job-title-company">
-              Relationship Manager – International Accounts • <span class="company-name">Turito Inc.</span>
-            </div>
-            <div class="job-meta">
-              <span>May 2024 – February 2025</span>
-              <span class="location-tag">• Hyderabad, India</span>
-            </div>
-          </div>
-          <ul class="bullet-list">
-            <li>Managed a portfolio of <strong>50+ high-value international EdTech accounts</strong>, sustaining an industry-leading <strong>97% client satisfaction (CSAT)</strong> and <strong>95% retention rate</strong> through rapid issue resolution and customized advisory.</li>
-            <li>Architected and implemented enterprise CRM workflow automations—including custom templates, trigger-based communication sequences, and stage pipelines—that slashed manual follow-up workload by <strong>95%</strong>.</li>
-            <li>Orchestrated executive QBRs and proactive account health assessments, strengthening key institutional partnerships and generating high-conversion upsell opportunities.</li>
-            <li>Analyzed platform usage analytics and user sentiment to present prioritized feature requests directly to the product team, successfully influencing the core product roadmap.</li>
-          </ul>
-        </article>
-
-        <!-- Vedantu -->
-        <article class="timeline-item">
-          <div class="job-header">
-            <div class="job-title-company">
-              Senior Student Account Manager – International • <span class="company-name">Vedantu</span>
-            </div>
-            <div class="job-meta">
-              <span>November 2020 – February 2024</span>
-              <span class="location-tag">• Hyderabad, India</span>
-            </div>
-          </div>
-          <ul class="bullet-list">
-            <li>Owned and nurtured a portfolio of <strong>300+ active international student accounts</strong>, driving student learning milestones and satisfaction via systematic touchpoints.</li>
-            <li>Attained a <strong>95% renewal rate</strong> by establishing early-warning indicators for at-risk accounts and executing targeted retention and intervention campaigns.</li>
-            <li>Engineered interactive KPI tracking dashboards using MS Excel and Google Sheets, giving management visibility into retention patterns and engagement health in real time.</li>
-            <li>Collaborated with academic faculty, technical support, and curriculum developers to resolve recurring student pain points and systematically improve delivery quality.</li>
-          </ul>
-        </article>
-
-        <!-- Destination Insurance Web Aggregators -->
-        <article class="timeline-item">
-          <div class="job-header">
-            <div class="job-title-company">
-              Web Aggregator – Insurance Consultant • <span class="company-name">Destination Insurance Web Aggregators Pvt Ltd.</span>
-            </div>
-            <div class="job-meta">
-              <span>April 2019 – October 2020</span>
-              <span class="location-tag">• Hyderabad, India</span>
-            </div>
-          </div>
-          <ul class="bullet-list">
-            <li>Delivered consultative advisory services on comprehensive insurance packages, assisting corporate and retail clients with plan comparisons, policy coverage nuances, and claims facilitation.</li>
-            <li>Conducted market intelligence research and spearheaded operational process refinements, resulting in enhanced inquiry handling efficiency and reduced client escalations.</li>
-          </ul>
-        </article>
-
-        <!-- Tata Business Services & Support Limited -->
-        <article class="timeline-item">
-          <div class="job-header">
-            <div class="job-title-company">
-              Customer Care Executive • <span class="company-name">Tata Business Services & Support Limited</span>
-            </div>
-            <div class="job-meta">
-              <span>April 2016 – April 2018</span>
-              <span class="location-tag">• Hyderabad, India</span>
-            </div>
-          </div>
-          <ul class="bullet-list">
-            <li>Delivered technical and billing resolution for enterprise and retail clients, securing a <strong>90% First Contact Resolution (FCR)</strong> rate while consistently outperforming stringent SLA targets.</li>
-            <li>Authored standard operating procedures (SOPs) and customer support knowledge-base repositories, slashing new agent onboarding duration by <strong>25%</strong> and boosting departmental efficiency.</li>
-          </ul>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- Education & Certifications Grid -->
-    <div class="two-col-grid">
-      
-      <!-- Education -->
-      <section class="section" aria-labelledby="edu-title">
-        <h2 id="edu-title" class="section-title">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
-          Education
-        </h2>
-        <div style="display:flex; flex-direction:column; gap:12px;">
-          <div class="edu-card">
-            <div class="edu-title">Master of Computer Applications (MCA)</div>
-            <div class="edu-school">Deccan College Of Engineering And Technology</div>
-            <div class="edu-dates">June 2017 – August 2020 • Computer Programming & Applications</div>
-          </div>
-          <div class="edu-card">
-            <div class="edu-title">Bachelor of Science (B.Sc.)</div>
-            <div class="edu-school">Anwar Ul Uloom College</div>
-            <div class="edu-dates">April 2013 – May 2016 • Mathematics, Computer Science & Electronics</div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Certifications & Awards -->
-      <section class="section" aria-labelledby="certs-title">
-        <h2 id="certs-title" class="section-title">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
-          Certifications & Awards
-        </h2>
-        <div style="display:flex; flex-direction:column; gap:12px;">
-          <div class="cert-card">
-            <div class="edu-title">Reveal 11 – Accelerator</div>
-            <div class="edu-school">Professional Certification</div>
-            <div class="edu-dates">Executive Professional Development</div>
-          </div>
-          <div class="cert-card">
-            <div class="edu-title">Rewards and Recognition (RNR) Awards</div>
-            <div class="edu-school">Multiple Performance Accolades</div>
-            <div class="edu-dates">Recognized for Exceptional Retention, SLA Adherence & Customer Advocacy</div>
-          </div>
-          <div class="cert-card">
-            <div class="edu-title">State-Level Technology Workshop</div>
-            <div class="edu-school">Academic & Professional Development</div>
-            <div class="edu-dates">Selected Participant & Tech Contributor</div>
-          </div>
-        </div>
-      </section>
-
     </div>
+  </footer>
 
-  </main>
+  <!-- Scroll to Top Button -->
+  <a href="#" class="scroll-top" title="Scroll to Top"><i class="bi bi-arrow-up-short" style="font-size:24px;"></i></a>
 
+  <!-- Image Lightbox Modal -->
+  <div id="image-modal" class="image-modal" aria-hidden="true" role="dialog">
+    <button class="modal-close" aria-label="Close modal">&times;</button>
+    <div class="modal-dialog-content">
+      <img class="modal-img" id="modal-img" src="" alt="Expanded View">
+      <div id="modal-caption" class="modal-caption"></div>
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js?v=20261026_02"></script>
 </body>
+
 </html>

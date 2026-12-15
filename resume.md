@@ -1,68 +1,89 @@
 # MOHAMMED AHMED
-**Client Relationship Manager | Customer Success & Account Growth Specialist**  
-Hyderabad, Telangana, India • +91 9014008694 / +91 8686871994 • [ahmed.mohammed8694@gmail.com](mailto:ahmed.mohammed8694@gmail.com)  
-[LinkedIn Profile](https://www.linkedin.com/in/ma8694) • [Online Portfolio](https://ahmedmohammed8694.wixsite.com/myportfolio)
+**Client Relationship Manager | Customer Success, Program Delivery & Account Operations**  
+Hyderabad, Telangana, India • +91-9014008694 • [mdahmed08061994@gmail.com](mailto:mdahmed08061994@gmail.com)  
+[LinkedIn Profile](https://www.linkedin.com/in/ahmed8694) • [GitHub](https://github.com/ahmedmohammed8694) • [Portfolio](https://midnightstories.dpdns.org)
 
 ---
 
 ### PROFESSIONAL SUMMARY
-Results-driven **Client Relationship & Customer Success Specialist** with **7+ years of experience** across EdTech, IT services, and enterprise consulting. Proven track record of managing high-value portfolios (300+ concurrent accounts), driving **97% client satisfaction** and maintaining **95% retention rates**. Expert in end-to-end customer lifecycle management, QBR facilitation, and architecting CRM workflow automations that reduced manual operational effort by **95%**. Adept at bridging technical, product, and operational teams to scale delivery pipelines and transform accounts into long-term brand advocates.
+Client Relationship Manager with **6+ years across EdTech and SaaS**, spanning program delivery, client success, and operations. Managed IT upskilling programs for **15 enterprise and academic partners** across Andhra Pradesh and Telangana, coordinating **13 concurrent programs** and supporting **15,000+ learners**. Built client trust through data-backed reporting and drove retention above **90%** across multiple client-facing roles. Skilled in cross-functional coordination across content, product, tech, and operations to deliver programs on schedule. Experienced in building full-stack web applications and CRM automations.
 
 ---
 
 ### CORE COMPETENCIES
-- **Client Lifecycle Management:** Onboarding & Activation, Retention & Churn Prevention, Account Renewals, Upselling, QBRs.
-- **Operations & Automation:** CRM Workflow Automation (Triggers, Pipelines, Templates), Escalation Management, SLA Adherence.
-- **Data & Analytics:** KPI Dashboards, Customer Health Scoring, Usage Analysis, Trend Forecasting (MS Excel, Google Sheets).
-- **Technical & Tools:** CRM Systems, Python (Fundamentals), Web Aggregators, Knowledge Base / Process Documentation.
-- **Cross-Functional Leadership:** Product-Tech Alignment, Enterprise Delivery Coordination, Stakeholder Communication.
+- **Program Delivery & Management:** Program Governance, Milestone Tracking, Stakeholder Management, SLA Adherence, Risk Mitigation, Escalation Handling.
+- **Client Relationship & Success:** Client Retention (>90%), Onboarding & Enablement, Cross-Functional Alignment, Strategic Reporting, Data-Driven Updates.
+- **Tools & Platforms:** CRM Systems, Advanced Excel & Google Sheets, KPI Dashboards, Knowledge Base / SOPs, Python (Fundamentals).
+- **Technical & Cloud:** Next.js 14, TypeScript, Prisma, PostgreSQL/PostGIS, Cloudflare (Pages, Functions, D1 SQL, R2), Firebase Auth, REST APIs.
 
 ---
 
 ### PROFESSIONAL EXPERIENCE
 
-#### **iamneo (Formerly Examly)** | Hyderabad, Telangana, India
-**Client Relationship Specialist** | *March 2025 – August 2026*
-- Managed end-to-end delivery of high-impact IT upskilling and technical assessment programs for **10+ enterprise and academic institutions** across India.
-- Slashed program delivery timelines by **20%** by instituting milestone-driven project coordination frameworks across product, content, and operations teams.
-- Redesigned learner onboarding and activation workflows, boosting program completion rates by **~15%** and enhancing stakeholder reporting transparency.
-- Established standardized tracking mechanisms and handoff protocols that eliminated operational bottlenecks, decreasing handoff errors by **30%** and accelerating issue resolution.
+#### **Iamneo.ai** | Hyderabad, Telangana, India
+**Client Relationship Manager** | *March 2025 – August 2026*
+- Managed end-to-end IT upskilling program delivery across **15 enterprise and academic partner institutions** in Andhra Pradesh and Telangana.
+- Coordinated **13 concurrent training programs**, supporting **15,000+ active learners** across the partner network.
+- Slashed program delivery timelines by **20%** through structured milestone tracking and weekly alignment meetings across product, content, and tech teams.
+- Maintained a **97% on-schedule milestone delivery rate** across all partner engagements.
+- Addressed delivery bottlenecks and resolved escalations within defined turnaround SLAs, maintaining strong partner relationships and driving repeat engagements.
+- Delivered data-backed weekly and monthly progress reports to institutional leadership, providing visibility into learner progression, assessment performance, and curriculum milestones.
 
 #### **Turito Inc.** | Hyderabad, Telangana, India
-**Relationship Manager – International Accounts** | *May 2024 – February 2025*
-- Spearheaded account management for **50+ international EdTech accounts**, consistently achieving **97% CSAT** and a **95% retention rate** via proactive engagement and rapid escalation turnaround.
-- Engineered and rolled out comprehensive CRM workflow automations (custom triggers, pipeline routing, automated outreach), cutting manual follow-up effort by **95%**.
-- Facilitated strategic Quarterly Business Reviews (QBRs) and customized success plans, deepening enterprise partnerships and uncovering high-value expansion opportunities.
-- Synthesized customer usage analytics and qualitative feedback into actionable product requirements, directly steering platform roadmap enhancements.
+**Relationship Manager** | *May 2024 – February 2025*
+- Managed client accounts across educational programs, sustaining a **97% client satisfaction (CSAT)** score and a **95% retention rate**.
+- Automated CRM workflows, standardizing status tracking and reducing manual follow-up effort by **95%**.
+- Served as primary escalation point for client concerns, resolving service delivery and onboarding issues within SLA targets.
+- Handled cross-functional coordination between sales, delivery, and tech support teams to keep accounts aligned and informed.
 
-#### **Vedantu** | Hyderabad, Telangana, India
-**Senior Student Account Manager – International** | *November 2020 – February 2024*
-- Managed an international portfolio of **300+ active student accounts**, driving sustained academic outcomes and user engagement through proactive relationship management.
-- Achieved an industry-leading **95% renewal rate** through targeted retention campaigns and predictive intervention on at-risk accounts.
-- Designed and maintained custom KPI dashboards in MS Excel and Google Sheets to monitor real-time engagement trends, retention indicators, and delivery health.
-- Partnered closely with academic, technical, and content operations to swiftly remediate delivery bottlenecks, continuously elevating overall student and parent experience.
+#### **Vedantu Innovations Pvt. Ltd** | Hyderabad, Telangana, India
+**Senior Student Account Manager** | *November 2020 – February 2024*
+- Managed relationship and retention for a portfolio of **200+ student accounts**, achieving consistent **95% renewal rates**.
+- Built and maintained engagement tracking dashboards using Excel and Google Sheets to monitor attendance, academic milestones, and renewal risk indicators.
+- Resolved parent escalations regarding academic schedules, tutor allocation, and service issues with rapid response times.
+- Conducted periodic review meetings with parents and students to discuss progress and gather feedback for service improvement.
 
-#### **Destination Insurance Web Aggregators Pvt Ltd.** | Hyderabad, Telangana, India
-**Web Aggregator – Insurance Consultant** | *April 2019 – October 2020*
-- Provided consultative advisory on complex insurance products, guiding clients through portfolio selection, policy coverage, and claims processing to minimize escalations.
-- Performed market research and implemented internal process optimizations that elevated client satisfaction scores and accelerated inquiry processing speed.
+#### **Destination Insurance Web Aggregators** | Hyderabad, Telangana, India
+**Web Aggregator** | *November 2019 – October 2020*
+- Built and maintained client relationships, providing consultation on life and general insurance products; sustained **98% CSAT**.
+- Collaborated across sales and operations teams to streamline product recommendations and policy issuance processes.
+- Tracked client engagement and satisfaction metrics to identify cross-sell opportunities and improve retention.
 
-#### **Tata Business Services & Support Limited** | Hyderabad, Telangana, India
+#### **Tata Business Support Services Pvt. Ltd** | Hyderabad, Telangana, India
 **Customer Care Executive** | *April 2016 – April 2018*
-- Handled tier-1 and tier-2 customer support operations, achieving a **90% First Contact Resolution (FCR)** rate on technical and billing inquiries while strictly maintaining SLA benchmarks.
-- Authored structured process documentation and knowledge-base resources, cutting new agent onboarding time by **25%** and standardizing support efficiency.
+- Handled inbound and outbound customer inquiries for telecommunications clients, achieving a **90% first-contact resolution (FCR)** rate.
+- Maintained SLA compliance across high-volume daily ticket queues, logging customer interactions in CRM tools.
+
+---
+
+### PERSONAL SOFTWARE PROJECTS
+
+#### **PCB – PC Bazaar** | P2P Classifieds & Escrow Marketplace for PC Hardware
+- Built a responsive web app enabling secure, location-based buying and selling of PC components across India.
+- Features include buyer/seller escrow payment integration (Cashfree), automated shipping tracking (Shiprocket), PostGIS-powered geo-radius search, real-time messaging, and Firebase OTP authentication.
+- **Tech Stack:** Next.js 14 (App Router), TypeScript, Prisma ORM, PostgreSQL (Supabase/PostGIS), Cashfree Escrow API, Shiprocket API, Cloudflare Pages & R2, Firebase Auth.
+- **GitHub:** [github.com/ahmedmohammed8694/PCB](https://github.com/ahmedmohammed8694/PCB)
+
+#### **Midnight Stories** | Anonymous Peer-Support Story-Sharing Platform
+- Designed and deployed a serverless, anonymous story-sharing web application for mental health and peer support.
+- Features include anonymous post creation with moderation flags, interactive reactions (hearts, hugs, stars), comment threads, category filtering, and rate-limiting.
+- **Tech Stack:** Cloudflare Pages (JAMstack HTML/CSS/JS), Cloudflare Pages Functions (Edge Workers), Cloudflare D1 (Serverless SQLite), Cloudflare R2 (Image Storage).
+- **Live Demo:** [midnightstories.dpdns.org](https://midnightstories.dpdns.org) • **GitHub:** [github.com/ahmedmohammed8694/Mid-Night-stories-Logins](https://github.com/ahmedmohammed8694/Mid-Night-stories-Logins)
 
 ---
 
 ### EDUCATION
-- **Master of Computer Applications (MCA)** – Computer Applications & Programming  
-  *Deccan College of Engineering and Technology* | June 2017 – August 2020
-- **Bachelor of Science (B.Sc.)** – Mathematics, Computer Science & Electronics  
-  *Anwar Ul Uloom College* | April 2013 – May 2016
+- **Master of Computer Applications (MCA)**  
+  *Deccan College of Engineering and Technology, Hyderabad* | Graduated 2020
+- **Bachelor of Science (B.Sc.)** – Mathematics, Electronics & Computer Science  
+  *Anwar-ul-Uloom College, Hyderabad* | Graduated 2016
 
 ---
 
-### CERTIFICATIONS & HONORS
-- **Certification:** Reveal 11 - Accelerator
-- **Awards:** Multiple Rewards & Recognition (RNR) Accolades for Outstanding Client Retention & Operational Excellence
-- **Extracurricular:** Participant & Contributor in State-Level Technology Workshops
+### CERTIFICATIONS & RECOGNITION
+- **Python Fundamentals** — Great Learning
+- **Google Analytics Certification** — Google Skillshop
+- **Reveal 11: Accelerator** — Brainspace
+- **Reveal Reviewer** — Brainspace
+- **Reveal Data Processing** — Brainspace
+- Multiple **Rewards & Recognition (RNR)** Accolades for Outstanding Client Retention & Operational Excellence

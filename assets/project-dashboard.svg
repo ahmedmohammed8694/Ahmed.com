@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="60%" stop-color="#431407"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="glow3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)" rx="16"/>
+  <!-- Decorative Analytics Curves -->
+  <g opacity="0.8" transform="translate(140, 80)">
+    <!-- Dashboard mockup frame -->
+    <rect x="0" y="0" width="520" height="210" rx="12" fill="#0f172a" stroke="#f97316" stroke-width="1.5" opacity="0.95"/>
+    <circle cx="20" cy="20" r="5" fill="#ef4444"/>
+    <circle cx="36" cy="20" r="5" fill="#f59e0b"/>
+    <circle cx="52" cy="20" r="5" fill="#10b981"/>
+    <text x="80" y="24" fill="#94a3b8" font-family="sans-serif" font-size="11">KPI Health Scoring &amp; Retention Predictor</text>
+
+    <!-- Bar Chart Visuals -->
+    <rect x="40" y="140" width="40" height="45" rx="4" fill="#f97316" opacity="0.85"/>
+    <rect x="100" y="110" width="40" height="75" rx="4" fill="#fb923c" opacity="0.85"/>
+    <rect x="160" y="80" width="40" height="105" rx="4" fill="#38bdf8" opacity="0.85"/>
+    <rect x="220" y="60" width="40" height="125" rx="4" fill="#10b981" opacity="0.95"/>
+    
+    <!-- Retention Metric Box -->
+    <rect x="300" y="60" width="180" height="125" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="390" y="95" fill="#94a3b8" font-family="sans-serif" font-size="12" text-anchor="middle">RENEWAL RATE</text>
+    <text x="390" y="140" fill="#10b981" font-family="sans-serif" font-size="36" font-weight="bold" text-anchor="middle">95%</text>
+    <text x="390" y="165" fill="#cbd5e1" font-family="sans-serif" font-size="11" text-anchor="middle">Across 300+ Accounts</text>
+  </g>
+  <!-- Title Badge -->
+  <rect x="230" y="330" width="340" height="42" rx="21" fill="#0f172a" stroke="url(#glow3)" stroke-width="2"/>
+  <text x="400" y="357" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle" letter-spacing="0.5">PREDICTIVE RETENTION DASHBOARD</text>
+</svg>

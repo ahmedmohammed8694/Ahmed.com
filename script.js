@@ -267,7 +267,12 @@ function initContactForm() {
       const result = await response.json().catch(() => ({}));
 
       if (!response.ok || result.success === 'false' || result.success === false) {
-        throw new Error(result.message || 'Unable to send message right now.');
+        const reason = result.message ? `${result.message} ` : 'Could not send automatically. ';
+        const mailto = `mailto:${targetEmail}?subject=${encodeURIComponent(subject + ' - ' + name)}&body=${encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + message)}`;
+        feedback.className = 'form-feedback error';
+        feedback.innerHTML = `${reason}<a href="${mailto}" style="color:inherit;text-decoration:underline;">Click here to send via your email app</a>.`;
+        feedback.style.display = 'block';
+        return;
       }
 
       feedback.className = 'form-feedback success';

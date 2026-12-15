@@ -228,7 +228,28 @@ function initContactForm() {
 
   const submitBtn = form.querySelector('button[type="submit"]');
   const originalBtnText = submitBtn ? submitBtn.innerHTML : 'Send Message';
+  const whatsappBtn = form.querySelector('a[href*="wa.me/"]');
   const targetEmail = 'mdahmed08061994@gmail.com';
+
+  if (whatsappBtn) {
+    whatsappBtn.addEventListener('click', (e) => {
+      const name = document.getElementById('name-field').value.trim();
+      const email = document.getElementById('email-field').value.trim();
+      const subject = document.getElementById('subject-field').value.trim();
+      const message = document.getElementById('message-field').value.trim();
+
+      if (name || message) {
+        e.preventDefault();
+        const lines = ['Hi Mohammed,'];
+        if (name) lines.push(`Name: ${name}`);
+        if (email) lines.push(`Email: ${email}`);
+        if (subject) lines.push(`Subject: ${subject}`);
+        if (message) lines.push(`\n${message}`);
+        const waUrl = `https://wa.me/919014008694?text=${encodeURIComponent(lines.join('\n'))}`;
+        window.open(waUrl, '_blank', 'noopener');
+      }
+    });
+  }
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();

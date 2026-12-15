@@ -55,6 +55,32 @@ async function sendViaWeb3Forms(env, { name, email, subject, message }) {
   return data;
 }
 
+async function sendViaWhatsApp(env, { name, email, subject, message }) {
+  const toNumber = env.WHATSAPP_TO || '919014008694';
+  const url = `https://graph.facebook.com/v21.0/${env.WHATSAPP_PHONE_NUMBER_ID}/messages`;
+  const textBody = `New Portfolio Message\nName: ${name}\nEmail: ${email}\nSubject: ${subject}\n\n${message}`;
+
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: {
+      Authorization: `Bearer ${env.WHATSAPP_ACCESS_TOKEN}`,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      messaging_product: 'whatsapp',
+      to: toNumber,
+      type: 'text',
+      text: { body: textBody }
+    })
+  });
+
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || data.error) {
+    throw new Error(data.error?.message || `WhatsApp API error (${res.status})`);
+  }
+  return data;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -71,26 +97,47 @@ export default {
           return jsonResponse({ success: false, message: 'Name, email, and message are required.' }, 400);
         }
 
+        const tasks = [];
         if (env.RESEND_API_KEY) {
-          await sendViaResend(env, { name, email, subject, message });
-          return jsonResponse({ success: true, provider: 'resend' });
+          tasks.push({ name: 'resend', promise: sendViaResend(env, { name, email, subject, message }) });
+        } else if (env.WEB3FORMS_ACCESS_KEY) {
+          tasks.push({ name: 'web3forms', promise: sendViaWeb3Forms(env, { name, email, subject, message }) });
         }
 
-        if (env.WEB3FORMS_ACCESS_KEY) {
-          await sendViaWeb3Forms(env, { name, email, subject, message });
-          return jsonResponse({ success: true, provider: 'web3forms' });
+        if (env.WHATSAPP_ACCESS_TOKEN && env.WHATSAPP_PHONE_NUMBER_ID) {
+          tasks.push({ name: 'whatsapp', promise: sendViaWhatsApp(env, { name, email, subject, message }) });
         }
 
-        return jsonResponse(
-          {
-            success: false,
-            message: 'Email service not configured yet. Add RESEND_API_KEY or WEB3FORMS_ACCESS_KEY in Cloudflare Worker Variables & Secrets.'
-          },
-          503
-        );
+        if (tasks.length === 0) {
+          return jsonResponse(
+            {
+              success: false,
+              message: 'No delivery channel configured. Add RESEND_API_KEY or WHATSAPP_ACCESS_TOKEN + WHATSAPP_PHONE_NUMBER_ID in Cloudflare Worker Secrets.'
+            },
+            503
+          );
+        }
+
+        const results = await Promise.allSettled(tasks.map(t => t.promise));
+        const succeeded = [];
+        const errors = [];
+
+        results.forEach((r, idx) => {
+          if (r.status === 'fulfilled') {
+            succeeded.push(tasks[idx].name);
+          } else {
+            errors.push(`${tasks[idx].name}: ${r.reason?.message || 'failed'}`);
+          }
+        });
+
+        if (succeeded.length === 0) {
+          return jsonResponse({ success: false, message: errors.join(' | ') }, 500);
+        }
+
+        return jsonResponse({ success: true, deliveredVia: succeeded, warnings: errors });
       } catch (err) {
         return jsonResponse(
-          { success: false, message: err.message || 'Failed to send email.' },
+          { success: false, message: err.message || 'Failed to send message.' },
           500
         );
       }

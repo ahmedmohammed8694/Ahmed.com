@@ -501,82 +501,210 @@ document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') closeCertModal();
 });
 
-/* 11. Live GitHub Profile & Repo Auto-Update */
+/* 11. Live GitHub Profile, Contributions, Streak & Achievements Auto-Update */
 async function initGitHubLiveStatus() {
   const repoCountEl = document.getElementById('github-live-repos');
   const followersEl = document.getElementById('github-live-followers');
   const syncEl = document.getElementById('github-live-sync');
   const repoBadges = document.querySelectorAll('[data-github-repo]');
+  const yearBtns = document.querySelectorAll('[data-gh-year]');
 
   if (!repoCountEl && repoBadges.length === 0) return;
 
-  const formatDate = (iso) => {
+  const formatDate = (iso, withYear = true) => {
     if (!iso) return '';
-    const d = new Date(iso);
+    const d = new Date(`${iso.slice(0, 10)}T00:00:00Z`);
     if (Number.isNaN(d.getTime())) return '';
-    return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+    const opts = withYear
+      ? { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }
+      : { month: 'short', day: 'numeric', timeZone: 'UTC' };
+    return d.toLocaleDateString('en-US', opts);
   };
 
-  let data = null;
-  try {
-    const res = await fetch('/api/github', { headers: { Accept: 'application/json' } });
-    if (res.ok) {
-      const json = await res.json();
-      if (json && json.success) data = json;
-    }
-  } catch (_) {
-    // Fallback below if running outside Cloudflare Worker
-  }
+  const renderContributions = (contrib) => {
+    const titleEl = document.getElementById('gh-contrib-title');
+    const weeksGrid = document.getElementById('gh-weeks-grid');
+    const monthsRow = document.getElementById('gh-months-row');
+    const totalEl = document.getElementById('gh-total-contribs');
+    const totalRangeEl = document.getElementById('gh-total-range');
+    const curEl = document.getElementById('gh-current-streak');
+    const curRangeEl = document.getElementById('gh-current-range');
+    const longEl = document.getElementById('gh-longest-streak');
+    const longRangeEl = document.getElementById('gh-longest-range');
 
-  if (!data) {
-    try {
-      const user = 'ahmedmohammed8694';
-      const repoNames = Array.from(new Set(Array.from(repoBadges).map(el => el.getAttribute('data-github-repo')).filter(Boolean)));
-      const [profileRes, ...repoResList] = await Promise.all([
-        fetch(`https://api.github.com/users/${user}`),
-        ...repoNames.map(r => fetch(`https://api.github.com/repos/${user}/${r}`).catch(() => null))
-      ]);
-      if (profileRes.ok) {
-        const profile = await profileRes.json();
-        const repos = {};
-        for (let i = 0; i < repoNames.length; i++) {
-          if (repoResList[i] && repoResList[i].ok) {
-            const rd = await repoResList[i].json();
-            repos[repoNames[i]] = {
-              language: rd.language || 'Multi-language',
-              stars: rd.stargazers_count || 0,
-              updatedAt: rd.pushed_at || rd.updated_at
-            };
-          }
-        }
-        data = {
-          profile: { publicRepos: profile.public_repos, followers: profile.followers },
-          repos
-        };
-      }
-    } catch (_) {
+    if (!contrib || !Array.isArray(contrib.days) || contrib.days.length === 0) {
+      if (titleEl) titleEl.textContent = 'GitHub Contributions (visit profile for full graph)';
       return;
     }
-  }
 
-  if (!data) return;
+    if (titleEl) titleEl.textContent = contrib.totalText || `${contrib.totalCount} contributions`;
 
-  if (repoCountEl && data.profile && typeof data.profile.publicRepos === 'number') {
-    repoCountEl.textContent = `${data.profile.publicRepos} Public Repos`;
-  }
-  if (followersEl && data.profile && typeof data.profile.followers === 'number') {
-    followersEl.textContent = `${data.profile.followers} Followers`;
-  }
-  if (syncEl) {
-    syncEl.textContent = 'Live GitHub Sync Active';
-  }
+    if (weeksGrid && monthsRow) {
+      weeksGrid.innerHTML = '';
+      monthsRow.innerHTML = '';
 
-  repoBadges.forEach((badge) => {
-    const repoKey = badge.getAttribute('data-github-repo');
-    const info = data.repos && data.repos[repoKey];
-    if (!info) return;
-    const updated = formatDate(info.updatedAt);
-    badge.innerHTML = `<i class="bi bi-github"></i> ${info.language} &middot; &#9733; ${info.stars}${updated ? ` &middot; Updated ${updated}` : ''}`;
+      const weeks = [];
+      let currentWeek = new Array(7).fill(null);
+
+      contrib.days.forEach((day) => {
+        const dt = new Date(`${day.date}T00:00:00Z`);
+        const dow = dt.getUTCDay();
+        if (dow === 0 && currentWeek.some(Boolean)) {
+          weeks.push(currentWeek);
+          currentWeek = new Array(7).fill(null);
+        }
+        currentWeek[dow] = day;
+      });
+      if (currentWeek.some(Boolean)) weeks.push(currentWeek);
+
+      let lastMonth = '';
+      weeks.forEach((wk) => {
+        const firstDay = wk.find(Boolean);
+        const monthLbl = document.createElement('span');
+        if (firstDay) {
+          const m = new Date(`${firstDay.date}T00:00:00Z`).toLocaleDateString('en-US', { month: 'short', timeZone: 'UTC' });
+          if (m !== lastMonth) {
+            monthLbl.textContent = m;
+            lastMonth = m;
+          }
+        }
+        monthsRow.appendChild(monthLbl);
+
+        const col = document.createElement('div');
+        col.className = 'gh-week-col';
+        for (let i = 0; i < 7; i++) {
+          const cell = document.createElement('span');
+          cell.className = 'gh-cell';
+          const d = wk[i];
+          if (d) {
+            cell.setAttribute('data-level', String(d.level || 0));
+            cell.title = `${d.date} · Activity level ${d.level}`;
+          } else {
+            cell.style.visibility = 'hidden';
+          }
+          col.appendChild(cell);
+        }
+        weeksGrid.appendChild(col);
+      });
+    }
+
+    const st = contrib.streak || {};
+    if (totalEl) totalEl.textContent = String(contrib.totalCount ?? 0);
+    if (totalRangeEl) {
+      totalRangeEl.textContent = st.rangeStart && st.rangeEnd
+        ? `${formatDate(st.rangeStart)} - ${formatDate(st.rangeEnd)}`
+        : 'Last Year';
+    }
+    if (curEl) curEl.textContent = String(st.current ?? 0);
+    if (curRangeEl) {
+      curRangeEl.textContent = st.currentEnd
+        ? (st.currentStart === st.currentEnd ? formatDate(st.currentEnd, false) : `${formatDate(st.currentStart, false)} - ${formatDate(st.currentEnd, false)}`)
+        : 'No active streak';
+    }
+    if (longEl) longEl.textContent = String(st.longest ?? 0);
+    if (longRangeEl) {
+      longRangeEl.textContent = st.longestStart && st.longestEnd
+        ? `${formatDate(st.longestStart, false)} - ${formatDate(st.longestEnd, false)}`
+        : '--';
+    }
+  };
+
+  const renderAchievements = (achievements) => {
+    const listEl = document.getElementById('gh-achievements-list');
+    if (!listEl) return;
+
+    if (!achievements || achievements.length === 0) {
+      listEl.innerHTML = `<a href="https://github.com/ahmedmohammed8694?tab=achievements" target="_blank" rel="noopener" class="gh-achievement-badge"><i class="bi bi-award"></i> Quickdraw &amp; GitHub Achievements</a>`;
+      return;
+    }
+
+    listEl.innerHTML = achievements.map((a) => `
+      <a href="https://github.com/ahmedmohammed8694?tab=achievements" target="_blank" rel="noopener" class="gh-achievement-badge">
+        <img src="${a.img}" alt="${a.name}" loading="lazy">
+        <span>${a.name}</span>
+      </a>
+    `).join('');
+  };
+
+  const loadGitHubData = async (year = 'last-year') => {
+    const qs = year && year !== 'last-year' ? `?year=${encodeURIComponent(year)}` : '';
+    let data = null;
+
+    try {
+      const res = await fetch(`/api/github${qs}`, { headers: { Accept: 'application/json' } });
+      if (res.ok) {
+        const json = await res.json();
+        if (json && json.success) data = json;
+      }
+    } catch (_) {
+      // Fallback below if running outside Cloudflare Worker
+    }
+
+    if (!data) {
+      try {
+        const user = 'ahmedmohammed8694';
+        const repoNames = Array.from(new Set(Array.from(repoBadges).map(el => el.getAttribute('data-github-repo')).filter(Boolean)));
+        const [profileRes, ...repoResList] = await Promise.all([
+          fetch(`https://api.github.com/users/${user}`),
+          ...repoNames.map(r => fetch(`https://api.github.com/repos/${user}/${r}`).catch(() => null))
+        ]);
+        if (profileRes.ok) {
+          const profile = await profileRes.json();
+          const repos = {};
+          for (let i = 0; i < repoNames.length; i++) {
+            if (repoResList[i] && repoResList[i].ok) {
+              const rd = await repoResList[i].json();
+              repos[repoNames[i]] = {
+                language: rd.language || 'Multi-language',
+                stars: rd.stargazers_count || 0,
+                updatedAt: rd.pushed_at || rd.updated_at
+              };
+            }
+          }
+          data = {
+            profile: { publicRepos: profile.public_repos, followers: profile.followers },
+            repos
+          };
+        }
+      } catch (_) {
+        return;
+      }
+    }
+
+    if (!data) return;
+
+    if (repoCountEl && data.profile && typeof data.profile.publicRepos === 'number') {
+      repoCountEl.textContent = `${data.profile.publicRepos} Public Repos`;
+    }
+    if (followersEl && data.profile && typeof data.profile.followers === 'number') {
+      followersEl.textContent = `${data.profile.followers} Followers`;
+    }
+    if (syncEl) {
+      syncEl.textContent = 'Live GitHub Sync Active';
+    }
+
+    if (data.contributions) {
+      renderContributions(data.contributions);
+    }
+    renderAchievements(data.achievements);
+
+    repoBadges.forEach((badge) => {
+      const repoKey = badge.getAttribute('data-github-repo');
+      const info = data.repos && data.repos[repoKey];
+      if (!info) return;
+      const updated = formatDate(info.updatedAt);
+      badge.innerHTML = `<i class="bi bi-github"></i> ${info.language} &middot; &#9733; ${info.stars}${updated ? ` &middot; Updated ${updated}` : ''}`;
+    });
+  };
+
+  yearBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      yearBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      loadGitHubData(btn.getAttribute('data-gh-year'));
+    });
   });
+
+  loadGitHubData('last-year');
 }
 

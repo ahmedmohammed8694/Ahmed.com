@@ -1176,7 +1176,7 @@
       <div class="container">
 
         <!-- Live GitHub Profile Auto-Update Bar -->
-        <div class="github-live-bar" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:14px 18px; margin-bottom:22px; border-radius:10px; background:rgba(11,11,11,0.88); border:1px solid rgba(245,242,237,0.16);">
+        <div class="github-live-bar" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:14px 18px; margin-bottom:16px; border-radius:10px; background:rgba(11,11,11,0.88); border:1px solid rgba(245,242,237,0.16);">
           <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
             <span style="display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:8px; background:var(--crimson); color:var(--offwhite);"><i class="bi bi-github"></i></span>
             <div>
@@ -1193,6 +1193,77 @@
           <a href="https://github.com/ahmedmohammed8694" target="_blank" rel="noopener" class="btn-detail" style="margin:0;">
             <i class="bi bi-box-arrow-up-right"></i> View GitHub Profile
           </a>
+        </div>
+
+        <!-- Live GitHub Contributions, Streak & Achievements -->
+        <div class="gh-activity-grid">
+          <div class="gh-card">
+            <div class="gh-heatmap-header">
+              <div class="gh-heatmap-title" id="gh-contrib-title">Loading live GitHub contributions...</div>
+              <div class="gh-year-tabs" role="tablist" aria-label="GitHub Contributions Year">
+                <button type="button" class="gh-year-btn active" data-gh-year="last-year">Last Year</button>
+                <button type="button" class="gh-year-btn" data-gh-year="2026">2026</button>
+                <button type="button" class="gh-year-btn" data-gh-year="2025">2025</button>
+                <button type="button" class="gh-year-btn" data-gh-year="2024">2024</button>
+                <button type="button" class="gh-year-btn" data-gh-year="2023">2023</button>
+              </div>
+            </div>
+            <div class="gh-heatmap-scroll">
+              <div class="gh-heatmap-wrap">
+                <div class="gh-day-labels">
+                  <span></span><span></span><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span>
+                </div>
+                <div class="gh-weeks-wrap">
+                  <div class="gh-months-row" id="gh-months-row"></div>
+                  <div class="gh-weeks-grid" id="gh-weeks-grid"></div>
+                </div>
+              </div>
+            </div>
+            <div class="gh-heatmap-footer">
+              <a href="https://github.com/ahmedmohammed8694#year-link-2026" target="_blank" rel="noopener" style="color:var(--offwhite); text-decoration:underline; text-decoration-color:var(--crimson);">Live synced from github.com/ahmedmohammed8694</a>
+              <div class="gh-legend">
+                <span>Less</span>
+                <span class="gh-cell" data-level="0"></span>
+                <span class="gh-cell" data-level="1"></span>
+                <span class="gh-cell" data-level="2"></span>
+                <span class="gh-cell" data-level="3"></span>
+                <span class="gh-cell" data-level="4"></span>
+                <span>More</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gh-bottom-row">
+            <div class="gh-card">
+              <div class="gh-streak-grid">
+                <div class="gh-streak-col">
+                  <div class="gh-streak-num" id="gh-total-contribs">--</div>
+                  <div class="gh-streak-lbl">Total Contributions</div>
+                  <div class="gh-streak-sub" id="gh-total-range">Syncing...</div>
+                </div>
+                <div class="gh-streak-col">
+                  <div class="gh-streak-ring"><i class="bi bi-fire"></i><span id="gh-current-streak">--</span></div>
+                  <div class="gh-streak-lbl">Current Streak</div>
+                  <div class="gh-streak-sub" id="gh-current-range">Syncing...</div>
+                </div>
+                <div class="gh-streak-col">
+                  <div class="gh-streak-num" id="gh-longest-streak">--</div>
+                  <div class="gh-streak-lbl">Longest Streak</div>
+                  <div class="gh-streak-sub" id="gh-longest-range">Syncing...</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="gh-card">
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <strong style="color:var(--offwhite); font-size:14px;">Achievements</strong>
+                <a href="https://github.com/ahmedmohammed8694?tab=achievements" target="_blank" rel="noopener" style="font-size:12px; color:var(--offwhite); text-decoration:underline; text-decoration-color:var(--crimson);">View All ↗</a>
+              </div>
+              <div class="gh-achievements-list" id="gh-achievements-list">
+                <span style="font-size:12px; color:rgba(245,242,237,0.72);">Syncing achievements...</span>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div class="portfolio-filter-wrapper">
@@ -1749,7 +1820,7 @@
   </div>
 
   <!-- Script -->
-  <script src="script.js?v=20261221_01"></script>
+  <script src="script.js?v=20261221_02"></script>
 </body>
 
 </html>

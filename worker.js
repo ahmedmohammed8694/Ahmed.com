@@ -102,14 +102,127 @@ async function fetchGitHubJson(apiPath) {
   return res.json();
 }
 
+async function fetchGitHubText(url) {
+  const res = await fetch(url, {
+    headers: {
+      'User-Agent': 'Mozilla/5.0 (compatible; AhmedPortfolioWorker/1.0)',
+      Accept: 'text/html,application/xhtml+xml'
+    }
+  });
+  if (!res.ok) {
+    throw new Error(`GitHub HTML ${res.status}`);
+  }
+  return res.text();
+}
+
+function parseContributions(html) {
+  const totalMatch = html.match(/(\d[\d,]*)\s+contributions?\s+in\s+(?:the\s+last\s+year|\d{4})/i);
+  const totalText = totalMatch ? totalMatch[0].trim() : 'Contributions in the last year';
+  const totalCount = totalMatch ? parseInt(totalMatch[1].replace(/,/g, ''), 10) : 0;
+
+  // Parse day cells (GitHub renders td with data-date and data-level)
+  const daysMap = new Map();
+  const tdRegex = /<td[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d)"[^>]*>/g;
+  let m;
+  while ((m = tdRegex.exec(html)) !== null) {
+    daysMap.set(m[1], { date: m[1], level: parseInt(m[2], 10), count: null });
+  }
+  // Handle reversed attribute order just in case
+  if (daysMap.size === 0) {
+    const revRegex = /<td[^>]*data-level="(\d)"[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*>/g;
+    while ((m = revRegex.exec(html)) !== null) {
+      daysMap.set(m[2], { date: m[2], level: parseInt(m[1], 10), count: null });
+    }
+  }
+
+  const days = Array.from(daysMap.values()).sort((a, b) => a.date.localeCompare(b.date));
+
+  // Calculate streaks from active days (level > 0)
+  let longestStreak = 0;
+  let longestStart = '';
+  let longestEnd = '';
+  let run = 0;
+  let runStart = '';
+
+  for (let i = 0; i < days.length; i++) {
+    if (days[i].level > 0) {
+      if (run === 0) runStart = days[i].date;
+      run++;
+      if (run >= longestStreak) {
+        longestStreak = run;
+        longestStart = runStart;
+        longestEnd = days[i].date;
+      }
+    } else {
+      run = 0;
+    }
+  }
+
+  // Current streak ending at last day or day before last
+  let currentStreak = 0;
+  let currentStart = '';
+  let currentEnd = '';
+  if (days.length > 0) {
+    let idx = days.length - 1;
+    if (days[idx].level === 0 && idx > 0 && days[idx - 1].level > 0) {
+      idx--;
+    }
+    while (idx >= 0 && days[idx].level > 0) {
+      if (currentStreak === 0) currentEnd = days[idx].date;
+      currentStart = days[idx].date;
+      currentStreak++;
+      idx--;
+    }
+  }
+
+  return {
+    totalCount,
+    totalText,
+    days,
+    streak: {
+      current: currentStreak,
+      currentStart,
+      currentEnd,
+      longest: longestStreak,
+      longestStart,
+      longestEnd,
+      rangeStart: days[0]?.date || '',
+      rangeEnd: days[days.length - 1]?.date || ''
+    }
+  };
+}
+
+function parseAchievements(html) {
+  const badges = [];
+  const seen = new Set();
+  const imgRegex = /<img[^>]*alt="Achievement:\s*([^"]+)"[^>]*src="([^"]+)"[^>]*>/gi;
+  let m;
+  while ((m = imgRegex.exec(html)) !== null) {
+    const name = m[1].trim();
+    if (!seen.has(name)) {
+      seen.add(name);
+      badges.push({ name, img: m[2] });
+    }
+  }
+  return badges;
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
     if (url.pathname === '/api/github' && request.method === 'GET') {
       try {
-        const [profile, ...repoResults] = await Promise.all([
+        const yearParam = url.searchParams.get('year');
+        const validYear = yearParam && /^\d{4}$/.test(yearParam) ? yearParam : null;
+        const contribUrl = validYear
+          ? `https://github.com/users/${GITHUB_USER}/contributions?from=${validYear}-01-01&to=${validYear}-12-31`
+          : `https://github.com/users/${GITHUB_USER}/contributions`;
+
+        const [profile, contribHtml, achievementsHtml, ...repoResults] = await Promise.all([
           fetchGitHubJson(`/users/${GITHUB_USER}`),
+          fetchGitHubText(contribUrl).catch(() => ''),
+          fetchGitHubText(`https://github.com/${GITHUB_USER}?tab=achievements`).catch(() => ''),
           ...GITHUB_REPOS.map((repo) =>
             fetchGitHubJson(`/repos/${GITHUB_USER}/${repo}`).catch(() => null)
           )
@@ -129,9 +242,13 @@ export default {
           }
         });
 
+        const contributions = contribHtml ? parseContributions(contribHtml) : null;
+        const achievements = achievementsHtml ? parseAchievements(achievementsHtml) : [];
+
         return new Response(
           JSON.stringify({
             success: true,
+            year: validYear || 'last-year',
             profile: {
               login: profile.login,
               name: profile.name,
@@ -139,6 +256,8 @@ export default {
               followers: profile.followers,
               url: profile.html_url
             },
+            contributions,
+            achievements,
             repos
           }),
           {

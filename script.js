@@ -374,22 +374,9 @@ function initImageModal() {
 /* 10. Dynamic Random Panoramic Backgrounds from Images Collection */
 function initDynamicBackgrounds() {
   const bgGallery = [
-    { src: 'assets/bg/bg-1.jpg?v=3', name: 'Tea Hills Overlook' },
-    { src: 'assets/bg/bg-2.jpg?v=3', name: 'Tea Valleys Panorama' },
-    { src: 'assets/bg/bg-3.jpg?v=3', name: 'Green Hills Ride' },
-    { src: 'assets/bg/bg-4.jpg?v=3', name: 'Mountain Valley Vista' },
-    { src: 'assets/bg/bg-5.jpg?v=3', name: 'Shoreline Horizon' },
-    { src: 'assets/bg/bg-6.jpg?v=3', name: 'Terraced Hills View' },
-    { src: 'assets/bg/bg-7.jpg?v=3', name: 'Highland Ridge Scenic' },
-    { src: 'assets/bg/bg-8.jpg?v=3', name: 'Portrait Mountain View' },
-    { src: 'assets/bg/bg-9.jpg?v=3', name: 'Emerald Valley Road' },
-    { src: 'assets/bg/bg-10.jpg?v=3', name: 'Misty Peak Horizon' },
-    { src: 'assets/bg/bg-11.jpg?v=3', name: 'Scenic Ghat Curve' },
-    { src: 'assets/bg/bg-12.jpg?v=3', name: 'Mountain Road Ride' },
-    { src: 'assets/bg/bg-13.jpg?v=3', name: 'Misty Tea Hills Stop' },
-    { src: 'assets/bg/bg-14.jpg?v=3', name: 'Misty Green Valleys' },
-    { src: 'assets/bg/bg-15.jpg?v=3', name: 'Silent Mountain Ride' },
-    { src: 'assets/bg/bg-16.jpg?v=3', name: 'Triumphant Tea Hills' }
+    { src: 'assets/fantasy/bg-sky.jpg', name: 'Celestial Arcane Sky' },
+    { src: 'assets/fantasy/bg-forest.jpg', name: 'Enchanted Twilight Forest' },
+    { src: 'assets/fantasy/hero-arcane-bg.jpg', name: 'Dual-Flame Void' }
   ];
 
   const slider = document.getElementById('global-bg-slider') || document.getElementById('hero-bg-slider');

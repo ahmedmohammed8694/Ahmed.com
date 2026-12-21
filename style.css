@@ -4,35 +4,43 @@
 --------------------------------------------------------------*/
 
 :root {
-  --default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --heading-font: "Raleway", sans-serif;
-  --nav-font: "Poppins", sans-serif;
+  --default-font: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --heading-font: "Cinzel", Georgia, "Times New Roman", serif;
+  --nav-font: "Plus Jakarta Sans", system-ui, sans-serif;
 
-  /* Strict 3-Color Palette (Option 1: Obsidian Editorial) */
-  --black: #0B0B0B;
-  --crimson: #8B0D1A;
-  --offwhite: #F5F2ED;
+  /* Dark Arcane Dual-Flame Fantasy Palette */
+  --void: #05050A;
+  --obsidian: #0B0D18;
+  --sapphire: #2563EB;
+  --arcane-glow: #38BDF8;
+  --crimson: #D90429;
+  --crimson-deep: #8B0D1A;
+  --astral: #F4F6FF;
+  --starlight: #B4BDD6;
+
+  --black: var(--void);
+  --offwhite: var(--astral);
 
   /* Global Immersive Dark Glassmorphic Theme */
   --background-color: transparent;
-  --default-color: rgba(245, 242, 237, 0.85);
-  --heading-color: var(--offwhite);
+  --default-color: rgba(244, 246, 255, 0.88);
+  --heading-color: var(--astral);
   --accent-color: var(--crimson);
-  --accent-hover: rgba(139, 13, 26, 0.85);
-  --surface-color: rgba(11, 11, 11, 0.85);
-  --contrast-color: var(--offwhite);
+  --accent-hover: var(--sapphire);
+  --surface-color: rgba(11, 13, 24, 0.88);
+  --contrast-color: var(--astral);
 
   /* Nav / Sidebar Colors */
-  --nav-color: rgba(245, 242, 237, 0.72);
-  --nav-hover-color: var(--offwhite);
-  --nav-mobile-background-color: var(--black);
-  --nav-dropdown-background-color: var(--black);
-  --nav-dropdown-color: rgba(245, 242, 237, 0.75);
-  --nav-dropdown-hover-color: var(--offwhite);
+  --nav-color: var(--starlight);
+  --nav-hover-color: var(--astral);
+  --nav-mobile-background-color: var(--obsidian);
+  --nav-dropdown-background-color: var(--obsidian);
+  --nav-dropdown-color: var(--starlight);
+  --nav-dropdown-hover-color: var(--astral);
 
   /* Special Section Backgrounds */
   --light-background: transparent;
-  --border-color: rgba(245, 242, 237, 0.14);
+  --border-color: rgba(37, 99, 235, 0.25);
 }
 
 /* Global Reset */
@@ -3074,5 +3082,110 @@ textarea.form-control {
 .service-item:hover {
   border-color: rgba(139, 13, 26, 0.78);
   box-shadow: 0 16px 40px rgba(139, 13, 26, 0.28), inset 0 1px 0 rgba(245, 242, 237, 0.08);
+}
+
+/*--------------------------------------------------------------
+# Dark Arcane Dual-Flame Fantasy Theme Overrides
+--------------------------------------------------------------*/
+.global-bg-overlay {
+  background:
+    radial-gradient(circle at 20% 25%, rgba(37, 99, 235, 0.16) 0%, transparent 48%),
+    radial-gradient(circle at 82% 18%, rgba(217, 4, 41, 0.18) 0%, transparent 50%),
+    linear-gradient(180deg, rgba(5, 5, 10, 0.65) 0%, rgba(11, 13, 24, 0.82) 100%);
+}
+
+#hero.hero.section {
+  background:
+    linear-gradient(90deg, rgba(5, 5, 10, 0.92) 0%, rgba(5, 5, 10, 0.55) 45%, rgba(5, 5, 10, 0.25) 100%),
+    url('assets/fantasy/hero-arcane-bg.jpg') right center / cover no-repeat,
+    var(--void) !important;
+}
+
+.header {
+  background-color: var(--obsidian);
+  border-right: 1px solid rgba(37, 99, 235, 0.35);
+  box-shadow: 4px 0 32px rgba(5, 5, 10, 0.9), 1px 0 18px rgba(37, 99, 235, 0.18);
+}
+
+#navmenu a.active {
+  background: linear-gradient(90deg, rgba(37, 99, 235, 0.25), rgba(217, 4, 41, 0.22));
+  border-left: 3px solid var(--arcane-glow);
+  color: var(--astral);
+  box-shadow: 0 0 16px rgba(37, 99, 235, 0.25);
+}
+
+.section-title h2 {
+  letter-spacing: 0.04em;
+  text-shadow: 0 2px 16px rgba(37, 99, 235, 0.35);
+}
+
+.section-title h2:after {
+  background: linear-gradient(90deg, var(--sapphire), var(--astral), var(--crimson));
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.65), 0 0 18px rgba(217, 4, 41, 0.55);
+}
+
+.hero-btn-primary,
+.sidebar-btn-primary,
+.btn-send {
+  background: linear-gradient(135deg, var(--crimson) 0%, var(--crimson-deep) 55%, var(--sapphire) 130%);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: var(--astral);
+  box-shadow: 0 6px 22px rgba(217, 4, 41, 0.35), 0 0 14px rgba(37, 99, 235, 0.25);
+}
+
+.hero-btn-primary:hover,
+.sidebar-btn-primary:hover,
+.btn-send:hover {
+  box-shadow: 0 10px 30px rgba(217, 4, 41, 0.5), 0 0 22px rgba(56, 189, 248, 0.45);
+}
+
+.stats-item,
+.skill-card,
+.work-timeline-card,
+.edu-card,
+.cert-cards-subgrid .cert-card,
+.portfolio-card,
+.service-item,
+.gh-card,
+.info-wrap,
+.contact-form-wrap {
+  background: rgba(11, 13, 24, 0.86);
+  border-color: rgba(37, 99, 235, 0.28);
+}
+
+.stats-item:hover,
+.skill-card:hover,
+.work-timeline-card:hover,
+.edu-card:hover,
+.cert-cards-subgrid .cert-card:hover,
+.portfolio-card:hover,
+.service-item:hover {
+  border-color: rgba(56, 189, 248, 0.65);
+  box-shadow: 0 16px 40px rgba(37, 99, 235, 0.22), 0 6px 20px rgba(217, 4, 41, 0.2);
+}
+
+.portfolio-card {
+  border-top: 3px solid var(--sapphire);
+}
+
+.portfolio-img-wrap {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.28) 0%, rgba(11, 13, 24, 0.96) 55%, rgba(217, 4, 41, 0.22) 100%);
+}
+
+.portfolio-metric {
+  background: linear-gradient(90deg, rgba(37, 99, 235, 0.14), rgba(217, 4, 41, 0.1));
+  border-left: 3px solid var(--arcane-glow);
+}
+
+.gh-cell[data-level="1"] { background: rgba(37, 99, 235, 0.35); border-color: rgba(37, 99, 235, 0.5); }
+.gh-cell[data-level="2"] { background: rgba(37, 99, 235, 0.65); border-color: rgba(56, 189, 248, 0.7); }
+.gh-cell[data-level="3"] { background: rgba(217, 4, 41, 0.72); border-color: rgba(217, 4, 41, 0.85); }
+.gh-cell[data-level="4"] { background: var(--crimson); border-color: rgba(244, 246, 255, 0.45); }
+
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: clamp(28px, 8vw, 40px);
+    word-break: break-word;
+  }
 }
 

@@ -389,9 +389,20 @@ function initDynamicBackgrounds() {
   const slide2 = document.getElementById('global-bg-2') || document.getElementById('hero-bg-2');
   const indicator = document.getElementById('bg-scene-indicator');
   const shuffleBtn = document.getElementById('btn-shuffle-bg');
+  const bgControl = document.getElementById('global-bg-control');
+  const heroSection = document.getElementById('hero');
   const philosophySection = document.getElementById('philosophy');
 
   if (!slider || !slide1 || !slide2) return;
+
+  function toggleBgControlOnHero() {
+    if (!bgControl || !heroSection) return;
+    const onHero = window.scrollY < (heroSection.offsetTop + heroSection.offsetHeight - 120);
+    bgControl.style.display = onHero ? 'none' : '';
+  }
+
+  toggleBgControlOnHero();
+  window.addEventListener('scroll', toggleBgControlOnHero, { passive: true });
 
   // Preload all 8 background images so transitions are buttery smooth
   bgGallery.forEach(item => {

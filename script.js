@@ -374,9 +374,9 @@ function initImageModal() {
 /* 10. Dynamic Random Panoramic Backgrounds from Images Collection */
 function initDynamicBackgrounds() {
   const bgGallery = [
+    { src: 'assets/fantasy/hero-arcane-bg.jpg', name: 'Dual-Flame Void' },
     { src: 'assets/fantasy/bg-sky.jpg', name: 'Celestial Arcane Sky' },
-    { src: 'assets/fantasy/bg-forest.jpg', name: 'Enchanted Twilight Forest' },
-    { src: 'assets/fantasy/hero-arcane-bg.jpg', name: 'Dual-Flame Void' }
+    { src: 'assets/fantasy/bg-forest.jpg', name: 'Enchanted Twilight Forest' }
   ];
 
   const slider = document.getElementById('global-bg-slider') || document.getElementById('hero-bg-slider');
@@ -405,8 +405,8 @@ function initDynamicBackgrounds() {
     img.src = item.src;
   });
 
-  // Pick initial random background from collection
-  let currentIndex = Math.floor(Math.random() * bgGallery.length);
+  // Start with Dual-Flame Void (index 0) as primary full-page background
+  let currentIndex = 0;
   let activeSlide = 1;
 
   function applyBackground(index) {

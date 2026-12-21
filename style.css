@@ -3096,13 +3096,7 @@ textarea.form-control {
 
 #hero.hero.section {
   background:
-    linear-gradient(90deg, rgba(5, 5, 10, 0.92) 0%, rgba(5, 5, 10, 0.45) 42%, rgba(5, 5, 10, 0.08) 100%),
-    url('assets/fantasy/hero-arcane-bg.jpg') right center / cover no-repeat,
-    var(--void) !important;
-}
-
-#hero.hero.section:after {
-  display: none;
+    linear-gradient(90deg, rgba(5, 5, 10, 0.88) 0%, rgba(5, 5, 10, 0.42) 48%, rgba(5, 5, 10, 0.12) 100%) !important;
 }
 
 .header {

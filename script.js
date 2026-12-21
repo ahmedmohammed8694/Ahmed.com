@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initContactForm();
   initImageModal();
   initDynamicBackgrounds();
+  initGitHubLiveStatus();
 });
 
 /* 1. Mobile Header Sidebar Toggle */
@@ -499,4 +500,83 @@ function closeCertModal() {
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') closeCertModal();
 });
+
+/* 11. Live GitHub Profile & Repo Auto-Update */
+async function initGitHubLiveStatus() {
+  const repoCountEl = document.getElementById('github-live-repos');
+  const followersEl = document.getElementById('github-live-followers');
+  const syncEl = document.getElementById('github-live-sync');
+  const repoBadges = document.querySelectorAll('[data-github-repo]');
+
+  if (!repoCountEl && repoBadges.length === 0) return;
+
+  const formatDate = (iso) => {
+    if (!iso) return '';
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return '';
+    return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  };
+
+  let data = null;
+  try {
+    const res = await fetch('/api/github', { headers: { Accept: 'application/json' } });
+    if (res.ok) {
+      const json = await res.json();
+      if (json && json.success) data = json;
+    }
+  } catch (_) {
+    // Fallback below if running outside Cloudflare Worker
+  }
+
+  if (!data) {
+    try {
+      const user = 'ahmedmohammed8694';
+      const repoNames = Array.from(new Set(Array.from(repoBadges).map(el => el.getAttribute('data-github-repo')).filter(Boolean)));
+      const [profileRes, ...repoResList] = await Promise.all([
+        fetch(`https://api.github.com/users/${user}`),
+        ...repoNames.map(r => fetch(`https://api.github.com/repos/${user}/${r}`).catch(() => null))
+      ]);
+      if (profileRes.ok) {
+        const profile = await profileRes.json();
+        const repos = {};
+        for (let i = 0; i < repoNames.length; i++) {
+          if (repoResList[i] && repoResList[i].ok) {
+            const rd = await repoResList[i].json();
+            repos[repoNames[i]] = {
+              language: rd.language || 'Multi-language',
+              stars: rd.stargazers_count || 0,
+              updatedAt: rd.pushed_at || rd.updated_at
+            };
+          }
+        }
+        data = {
+          profile: { publicRepos: profile.public_repos, followers: profile.followers },
+          repos
+        };
+      }
+    } catch (_) {
+      return;
+    }
+  }
+
+  if (!data) return;
+
+  if (repoCountEl && data.profile && typeof data.profile.publicRepos === 'number') {
+    repoCountEl.textContent = `${data.profile.publicRepos} Public Repos`;
+  }
+  if (followersEl && data.profile && typeof data.profile.followers === 'number') {
+    followersEl.textContent = `${data.profile.followers} Followers`;
+  }
+  if (syncEl) {
+    syncEl.textContent = 'Live GitHub Sync Active';
+  }
+
+  repoBadges.forEach((badge) => {
+    const repoKey = badge.getAttribute('data-github-repo');
+    const info = data.repos && data.repos[repoKey];
+    if (!info) return;
+    const updated = formatDate(info.updatedAt);
+    badge.innerHTML = `<i class="bi bi-github"></i> ${info.language} &middot; &#9733; ${info.stars}${updated ? ` &middot; Updated ${updated}` : ''}`;
+  });
+}
 

@@ -1174,7 +1174,27 @@
       </div>
 
       <div class="container">
-        
+
+        <!-- Live GitHub Profile Auto-Update Bar -->
+        <div class="github-live-bar" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding:14px 18px; margin-bottom:22px; border-radius:10px; background:rgba(11,11,11,0.88); border:1px solid rgba(245,242,237,0.16);">
+          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
+            <span style="display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:8px; background:var(--crimson); color:var(--offwhite);"><i class="bi bi-github"></i></span>
+            <div>
+              <strong style="color:var(--offwhite); font-size:14px;">GitHub: @ahmedmohammed8694</strong>
+              <div style="font-size:12px; color:rgba(245,242,237,0.75); display:flex; gap:10px; flex-wrap:wrap; margin-top:2px;">
+                <span id="github-live-repos">16 Public Repos</span>
+                <span>&middot;</span>
+                <span id="github-live-followers">0 Followers</span>
+                <span>&middot;</span>
+                <span id="github-live-sync" style="color:var(--offwhite);">Auto-Syncing...</span>
+              </div>
+            </div>
+          </div>
+          <a href="https://github.com/ahmedmohammed8694" target="_blank" rel="noopener" class="btn-detail" style="margin:0;">
+            <i class="bi bi-box-arrow-up-right"></i> View GitHub Profile
+          </a>
+        </div>
+
         <div class="portfolio-filter-wrapper">
           <ul class="portfolio-filters">
             <li data-filter="*" class="filter-active">All</li>
@@ -1208,6 +1228,9 @@
                 <span>Cashfree Escrow</span>
                 <span>Cloudflare R2</span>
               </div>
+              <div class="portfolio-metric" data-github-repo="PCB" style="font-size:12px;">
+                <i class="bi bi-github"></i> Syncing live GitHub status...
+              </div>
               <div class="portfolio-links">
                 <a href="https://github.com/ahmedmohammed8694/PCB" target="_blank" rel="noopener" class="btn-detail">
                   <i class="bi bi-github"></i> GitHub Repository
@@ -1236,11 +1259,77 @@
                 <span>AI Architecture</span>
                 <span>Full-Stack</span>
               </div>
+              <div class="portfolio-metric" data-github-repo="Mid-Night-stories-Logins" style="font-size:12px;">
+                <i class="bi bi-github"></i> Syncing live GitHub status...
+              </div>
               <div class="portfolio-links">
                 <a href="https://midnightstories.dpdns.org/" target="_blank" rel="noopener" class="btn-detail">
                   <i class="bi bi-box-arrow-up-right"></i> Visit Live Website
                 </a>
                 <a href="https://github.com/ahmedmohammed8694/Mid-Night-stories-Logins" target="_blank" rel="noopener" class="btn-detail" style="border-color:rgba(245,242,237,0.45); color:var(--offwhite);">
+                  <i class="bi bi-github"></i> GitHub Repo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 (Personal Project: Resune-Analiyes) -->
+          <div class="portfolio-card" data-category="software">
+            <div class="portfolio-img-wrap">
+              <img src="assets/project-crm.svg" alt="Resume Analyzer and Job Tracker" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-robot"></i> AI Agents &amp; Antigravity</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">AI Automation • Built with AI Agents &amp; Antigravity</span>
+              <h4>Resune-Analiyes: AI Resume Tailoring &amp; D1 Job Tracker</h4>
+              <p>Built with the help of AI agents and Antigravity to automate ATS resume tailoring, job evaluation workflows, and application tracking. Combines a Cloudflare Workers + D1 SQL backend (<code>job-tracker-d1</code>) with Looker Studio reporting (<code>looker-project</code>) for end-to-end pipeline analytics.</p>
+              <div class="portfolio-metric">
+                <strong>Architecture:</strong> JavaScript, Cloudflare Workers &amp; D1 SQL, Looker Studio, AI Agent Workflows (<code>AGENTS.md</code>).
+              </div>
+              <div class="portfolio-metric" data-github-repo="Resune-Analiyes" style="font-size:12px;">
+                <i class="bi bi-github"></i> Syncing live GitHub status...
+              </div>
+              <div class="portfolio-tags">
+                <span>AI Agents</span>
+                <span>Antigravity</span>
+                <span>Cloudflare D1</span>
+                <span>Looker Studio</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="https://github.com/ahmedmohammed8694/Resune-Analiyes" target="_blank" rel="noopener" class="btn-detail">
+                  <i class="bi bi-github"></i> GitHub Repo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 (Personal Project: Traveler-Travel-Synk-TTS) -->
+          <div class="portfolio-card" data-category="software">
+            <div class="portfolio-img-wrap">
+              <img src="assets/project-dashboard.svg" alt="Traveler Travel Sync TTS App" loading="lazy">
+              <div class="portfolio-overlay-badge"><i class="bi bi-phone"></i> Kotlin + Cloud</div>
+            </div>
+            <div class="portfolio-body">
+              <span class="portfolio-badge">Mobile &amp; Cloud • Built with AI Agents &amp; Antigravity</span>
+              <h4>Traveler – Travel Sync (TTS / RideSync)</h4>
+              <p>Engineered with the help of AI agents and Antigravity as a cross-stack travel and ride-sync platform. Pairs a native Kotlin Android application (Gradle) with a Cloudflare Workers/D1 backend (<code>cloudflare-backend</code>), Firebase/Firestore security rules, and Supabase SQL schemas.</p>
+              <div class="portfolio-metric">
+                <strong>Architecture:</strong> Kotlin (Android), Cloudflare Workers &amp; D1 SQL, Firebase/Firestore, Supabase.
+              </div>
+              <div class="portfolio-metric" data-github-repo="Traveler-Travel-Synk-TTS" style="font-size:12px;">
+                <i class="bi bi-github"></i> Syncing live GitHub status...
+              </div>
+              <div class="portfolio-tags">
+                <span>Kotlin</span>
+                <span>AI Agents</span>
+                <span>Antigravity</span>
+                <span>Cloudflare Workers</span>
+                <span>Firebase</span>
+                <span>Supabase</span>
+              </div>
+              <div class="portfolio-links">
+                <a href="https://github.com/ahmedmohammed8694/Traveler-Travel-Synk-TTS" target="_blank" rel="noopener" class="btn-detail">
                   <i class="bi bi-github"></i> GitHub Repo
                 </a>
               </div>
@@ -1660,7 +1749,7 @@
   </div>
 
   <!-- Script -->
-  <script src="script.js?v=20261215_03"></script>
+  <script src="script.js?v=20261221_01"></script>
 </body>
 
 </html>

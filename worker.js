@@ -81,9 +81,78 @@ async function sendViaWhatsApp(env, { name, email, subject, message }) {
   return data;
 }
 
+const GITHUB_USER = 'ahmedmohammed8694';
+const GITHUB_REPOS = [
+  'Resune-Analiyes',
+  'Mid-Night-stories-Logins',
+  'Traveler-Travel-Synk-TTS',
+  'PCB'
+];
+
+async function fetchGitHubJson(apiPath) {
+  const res = await fetch(`https://api.github.com${apiPath}`, {
+    headers: {
+      'User-Agent': 'AhmedPortfolioWorker/1.0',
+      Accept: 'application/vnd.github+json'
+    }
+  });
+  if (!res.ok) {
+    throw new Error(`GitHub API ${res.status}`);
+  }
+  return res.json();
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    if (url.pathname === '/api/github' && request.method === 'GET') {
+      try {
+        const [profile, ...repoResults] = await Promise.all([
+          fetchGitHubJson(`/users/${GITHUB_USER}`),
+          ...GITHUB_REPOS.map((repo) =>
+            fetchGitHubJson(`/repos/${GITHUB_USER}/${repo}`).catch(() => null)
+          )
+        ]);
+
+        const repos = {};
+        repoResults.forEach((repoData, idx) => {
+          if (repoData) {
+            repos[GITHUB_REPOS[idx]] = {
+              name: repoData.name,
+              language: repoData.language || 'Multi-language',
+              stars: repoData.stargazers_count || 0,
+              forks: repoData.forks_count || 0,
+              updatedAt: repoData.pushed_at || repoData.updated_at,
+              url: repoData.html_url
+            };
+          }
+        });
+
+        return new Response(
+          JSON.stringify({
+            success: true,
+            profile: {
+              login: profile.login,
+              name: profile.name,
+              publicRepos: profile.public_repos,
+              followers: profile.followers,
+              url: profile.html_url
+            },
+            repos
+          }),
+          {
+            status: 200,
+            headers: {
+              'Content-Type': 'application/json',
+              'Cache-Control': 'public, max-age=600'
+            }
+          }
+        );
+      } catch (err) {
+        return jsonResponse({ success: false, message: err.message || 'GitHub status unavailable' }, 502);
+      }
+    }
 
     if (url.pathname === '/api/contact' && request.method === 'POST') {
       try {

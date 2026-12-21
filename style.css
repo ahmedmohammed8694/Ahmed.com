@@ -457,11 +457,12 @@ h1, h2, h3, h4, h5, h6 {
   width: 100%;
   min-height: 100vh;
   position: relative;
+  z-index: 1;
   padding: 80px 0;
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  background-color: transparent;
+  background-color: var(--black);
   overflow: hidden;
 }
 
@@ -479,9 +480,9 @@ h1, h2, h3, h4, h5, h6 {
   position: absolute;
   right: 2%;
   bottom: 0;
-  width: 55%;
-  height: 92%;
-  background: url('assets/hero-home-bg.png') right bottom / contain no-repeat;
+  width: 62%;
+  height: 95%;
+  background: url('assets/hero-home-bg.png') right center / contain no-repeat;
   z-index: 2;
   pointer-events: none;
 }

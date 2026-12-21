@@ -1596,14 +1596,8 @@ h1, h2, h3, h4, h5, h6 {
 /* Right Column: Certificates Subgrid */
 .cert-cards-subgrid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-
-@media (max-width: 520px) {
-  .cert-cards-subgrid {
-    grid-template-columns: 1fr;
-  }
+  grid-template-columns: 1fr;
+  gap: 14px;
 }
 
 .cert-card {
@@ -1613,11 +1607,17 @@ h1, h2, h3, h4, h5, h6 {
   border: 1px solid rgba(245, 242, 237, 0.12);
   border-radius: 14px;
   overflow: hidden;
-  cursor: pointer;
   display: flex;
   flex-direction: column;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
   box-shadow: 0 6px 20px rgba(11, 11, 11, 0.35);
+}
+
+.cert-desc {
+  font-size: 13px;
+  line-height: 1.55;
+  color: rgba(245, 242, 237, 0.82);
+  margin: 8px 0 12px;
 }
 
 .cert-card:hover {

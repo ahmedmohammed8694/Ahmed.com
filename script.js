@@ -374,14 +374,14 @@ function initImageModal() {
 /* 10. Dynamic Random Panoramic Backgrounds from Images Collection */
 function initDynamicBackgrounds() {
   const bgGallery = [
-    { src: 'assets/bg/bg-1.jpg', name: 'Mountain Highway Panorama' },
-    { src: 'assets/bg/bg-2.jpg', name: 'Western Ghats Ridge Lookout' },
-    { src: 'assets/bg/bg-3.jpg', name: 'Tea Plantation Slopes' },
-    { src: 'assets/bg/bg-4.jpg', name: 'Winding Mountain Pass' },
-    { src: 'assets/bg/bg-5.jpg', name: 'Scenic Summit Overlook' },
-    { src: 'assets/bg/bg-6.jpg', name: 'Alpine Reservoir Shore' },
-    { src: 'assets/bg/bg-7.jpg', name: 'Valley Horizon Vista' },
-    { src: 'assets/bg/bg-8.jpg', name: 'Sunrise Mountain Ascent' }
+    { src: 'assets/bg/bg-1.jpg?v=2', name: 'Ocean Horizon Shore' },
+    { src: 'assets/bg/bg-2.jpg?v=2', name: 'Mountain Pass Ride' },
+    { src: 'assets/bg/bg-3.jpg?v=2', name: 'Highland Highway Curve' },
+    { src: 'assets/bg/bg-4.jpg?v=2', name: 'Tea Estate Ridge' },
+    { src: 'assets/bg/bg-5.jpg?v=2', name: 'Munnar Valley Overlook' },
+    { src: 'assets/bg/bg-6.jpg?v=2', name: 'Emerald Tea Slopes' },
+    { src: 'assets/bg/bg-7.jpg?v=2', name: 'Summit Sky Panorama' },
+    { src: 'assets/bg/bg-8.jpg?v=2', name: 'Ghat Road Overlook' }
   ];
 
   const slider = document.getElementById('global-bg-slider') || document.getElementById('hero-bg-slider');

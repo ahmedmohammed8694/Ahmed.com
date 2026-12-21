@@ -77,7 +77,7 @@ h1, h2, h3, h4, h5, h6 {
 --------------------------------------------------------------*/
 .header {
   color: var(--contrast-color);
-  background: linear-gradient(180deg, rgba(11, 11, 11, 0.72), rgba(11, 11, 11, 0.88)), url('assets/sidebar-bg.png') center top / cover no-repeat;
+  background: linear-gradient(180deg, rgba(11, 11, 11, 0.72), rgba(11, 11, 11, 0.88)), url('assets/sidebar-bg.png') center bottom / 95% auto no-repeat;
   background-color: var(--black);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);

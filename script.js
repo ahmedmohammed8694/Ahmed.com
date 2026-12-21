@@ -90,10 +90,20 @@ function initTypedEffect() {
   typeLoop();
 }
 
-/* 3. Navigation Active Link on Scroll */
+/* 3. Navigation Active Link on Scroll & Alternating Sidebar Background */
 function initNavScrollspy() {
+  const header = document.getElementById('header');
   const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('#navmenu a');
+  const navLinks = Array.from(document.querySelectorAll('#navmenu a'));
+
+  function syncSidebarBg(activeIdx) {
+    if (!header || activeIdx < 0) return;
+    header.classList.toggle('sidebar-bg-alt', activeIdx % 2 === 1);
+  }
+
+  navLinks.forEach((link, idx) => {
+    link.addEventListener('click', () => syncSidebarBg(idx));
+  });
 
   function updateActiveLink() {
     let position = window.scrollY + 180;
@@ -104,10 +114,11 @@ function initNavScrollspy() {
       let id = sec.getAttribute('id');
 
       if (position >= top && position < top + height) {
-        navLinks.forEach(link => {
+        navLinks.forEach((link, idx) => {
           link.classList.remove('active');
           if (link.getAttribute('href') === `#${id}`) {
             link.classList.add('active');
+            syncSidebarBg(idx);
           }
         });
       }

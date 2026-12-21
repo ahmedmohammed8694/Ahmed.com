@@ -95,6 +95,11 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
 }
 
+.header.sidebar-bg-alt {
+  background: linear-gradient(180deg, rgba(11, 11, 11, 0.72), rgba(11, 11, 11, 0.88)), url('assets/sidebar-bg-2.png') center bottom / 95% auto no-repeat;
+  background-color: var(--black);
+}
+
 .header .profile-img {
   margin: 20px auto 10px auto;
   text-align: center;

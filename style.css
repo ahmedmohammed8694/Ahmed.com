@@ -3184,7 +3184,8 @@ textarea.form-control {
 
 @media (max-width: 768px) {
   .hero h2 {
-    font-size: clamp(28px, 8vw, 40px);
+    font-size: 26px !important;
+    line-height: 1.2;
     word-break: break-word;
   }
 }

@@ -374,14 +374,22 @@ function initImageModal() {
 /* 10. Dynamic Random Panoramic Backgrounds from Images Collection */
 function initDynamicBackgrounds() {
   const bgGallery = [
-    { src: 'assets/bg/bg-1.jpg?v=2', name: 'Ocean Horizon Shore' },
-    { src: 'assets/bg/bg-2.jpg?v=2', name: 'Mountain Pass Ride' },
-    { src: 'assets/bg/bg-3.jpg?v=2', name: 'Highland Highway Curve' },
-    { src: 'assets/bg/bg-4.jpg?v=2', name: 'Tea Estate Ridge' },
-    { src: 'assets/bg/bg-5.jpg?v=2', name: 'Munnar Valley Overlook' },
-    { src: 'assets/bg/bg-6.jpg?v=2', name: 'Emerald Tea Slopes' },
-    { src: 'assets/bg/bg-7.jpg?v=2', name: 'Summit Sky Panorama' },
-    { src: 'assets/bg/bg-8.jpg?v=2', name: 'Ghat Road Overlook' }
+    { src: 'assets/bg/bg-1.jpg?v=3', name: 'Tea Hills Overlook' },
+    { src: 'assets/bg/bg-2.jpg?v=3', name: 'Tea Valleys Panorama' },
+    { src: 'assets/bg/bg-3.jpg?v=3', name: 'Green Hills Ride' },
+    { src: 'assets/bg/bg-4.jpg?v=3', name: 'Mountain Valley Vista' },
+    { src: 'assets/bg/bg-5.jpg?v=3', name: 'Shoreline Horizon' },
+    { src: 'assets/bg/bg-6.jpg?v=3', name: 'Terraced Hills View' },
+    { src: 'assets/bg/bg-7.jpg?v=3', name: 'Highland Ridge Scenic' },
+    { src: 'assets/bg/bg-8.jpg?v=3', name: 'Portrait Mountain View' },
+    { src: 'assets/bg/bg-9.jpg?v=3', name: 'Emerald Valley Road' },
+    { src: 'assets/bg/bg-10.jpg?v=3', name: 'Misty Peak Horizon' },
+    { src: 'assets/bg/bg-11.jpg?v=3', name: 'Scenic Ghat Curve' },
+    { src: 'assets/bg/bg-12.jpg?v=3', name: 'Mountain Road Ride' },
+    { src: 'assets/bg/bg-13.jpg?v=3', name: 'Misty Tea Hills Stop' },
+    { src: 'assets/bg/bg-14.jpg?v=3', name: 'Misty Green Valleys' },
+    { src: 'assets/bg/bg-15.jpg?v=3', name: 'Silent Mountain Ride' },
+    { src: 'assets/bg/bg-16.jpg?v=3', name: 'Triumphant Tea Hills' }
   ];
 
   const slider = document.getElementById('global-bg-slider') || document.getElementById('hero-bg-slider');
@@ -425,7 +433,7 @@ function initDynamicBackgrounds() {
     activeSlide = activeSlide === 1 ? 2 : 1;
 
     if (indicator) {
-      indicator.innerHTML = `<i class="bi bi-geo-alt"></i> ${scene.name} (${index + 1}/8)`;
+      indicator.innerHTML = `<i class="bi bi-geo-alt"></i> ${scene.name} (${index + 1}/${bgGallery.length})`;
     }
 
     // Keep Philosophy transparent so the global background shines through seamlessly

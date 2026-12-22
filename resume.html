@@ -8,26 +8,26 @@
   <meta name="description" content="Professional Resume of Mohammed Ahmed - Client Relationship Manager with 8+ years of total experience (5+ years across EdTech and SaaS), program delivery, 15 enterprise partners, and full-stack software development.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --primary: #1e293b;
-      --primary-light: #334155;
-      --accent: #2563eb;
-      --accent-light: #eff6ff;
-      --accent-border: #bfdbfe;
-      --success: #059669;
-      --success-light: #ecfdf5;
-      --text-main: #0f172a;
-      --text-muted: #475569;
-      --text-light: #64748b;
-      --bg: #f8fafc;
-      --card-bg: #ffffff;
-      --border: #e2e8f0;
-      --border-subtle: #f1f5f9;
-      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-      --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.05);
-      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.03);
+      --primary: #F2F4FF;
+      --primary-light: #C9CEF2;
+      --accent: #6673C5;
+      --accent-light: rgba(60, 67, 148, 0.24);
+      --accent-border: rgba(102, 115, 197, 0.45);
+      --success: #6673C5;
+      --success-light: rgba(60, 67, 148, 0.22);
+      --text-main: #F2F4FF;
+      --text-muted: #C9CEF2;
+      --text-light: rgba(201, 206, 242, 0.8);
+      --bg: #040106;
+      --card-bg: rgba(8, 9, 26, 0.90);
+      --border: rgba(102, 115, 197, 0.28);
+      --border-subtle: rgba(102, 115, 197, 0.16);
+      --shadow-sm: 0 2px 8px rgba(4, 1, 6, 0.5);
+      --shadow: 0 8px 24px rgba(4, 1, 6, 0.65);
+      --shadow-lg: 0 18px 44px rgba(4, 1, 6, 0.8), 0 0 24px rgba(60, 67, 148, 0.2);
       --radius: 12px;
       --radius-sm: 6px;
     }
@@ -40,12 +40,19 @@
 
     body {
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: var(--bg);
+      background:
+        linear-gradient(180deg, rgba(4, 1, 6, 0.82) 0%, rgba(8, 9, 26, 0.92) 100%),
+        url('assets/fantasy-theme/scene-01-final-embrace.jpg') center top / cover fixed no-repeat;
+      background-color: var(--bg);
       color: var(--text-main);
       line-height: 1.5;
       font-size: 14px;
       -webkit-font-smoothing: antialiased;
       padding: 24px 16px;
+    }
+
+    h1, h2, .section-title {
+      font-family: 'Cinzel', Georgia, serif;
     }
 
     /* Print & Controls Bar */
@@ -55,7 +62,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: #ffffff;
+      background: var(--card-bg);
       padding: 10px 18px;
       border-radius: var(--radius);
       border: 1px solid var(--border);
@@ -640,6 +647,26 @@
       a {
         text-decoration: none !important;
         color: #0f172a !important;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+
+      .resume-container, .metric-card, .skill-category, .project-card, .edu-card, .cert-card {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border-color: #cbd5e1 !important;
+        box-shadow: none !important;
+      }
+
+      h1, h2, .section-title, .metric-val, .job-title-company, .project-title, .edu-title {
+        color: #0f172a !important;
+      }
+
+      .summary-text, .bullet-list, .project-desc, .edu-school, .edu-dates, .job-meta {
+        color: #334155 !important;
       }
 
       .timeline-item, .edu-card, .cert-card, .project-card, .skills-container, .two-col-grid {

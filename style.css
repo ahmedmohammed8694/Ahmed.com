@@ -3168,11 +3168,11 @@ textarea.form-control {
 .about-grid,
 .resume-download-bar,
 .portfolio .portfolio-filters {
-  background: rgba(8, 9, 26, 0.44) !important;
-  backdrop-filter: blur(18px) saturate(140%);
-  -webkit-backdrop-filter: blur(18px) saturate(140%);
-  border-color: rgba(102, 115, 197, 0.32) !important;
-  box-shadow: 0 12px 32px rgba(4, 1, 6, 0.45), inset 0 1px 0 rgba(242, 244, 255, 0.12);
+  background: rgba(8, 9, 26, 0.22) !important;
+  backdrop-filter: blur(10px) saturate(135%);
+  -webkit-backdrop-filter: blur(10px) saturate(135%);
+  border-color: rgba(102, 115, 197, 0.35) !important;
+  box-shadow: 0 10px 28px rgba(4, 1, 6, 0.35), inset 0 1px 0 rgba(242, 244, 255, 0.14);
 }
 
 .stats-item:hover,
@@ -3183,34 +3183,34 @@ textarea.form-control {
 .portfolio-card:hover,
 .service-item:hover,
 .gh-card:hover {
-  background: rgba(28, 31, 80, 0.46) !important;
-  border-color: rgba(102, 115, 197, 0.72) !important;
-  box-shadow: 0 18px 44px rgba(60, 67, 148, 0.28), 0 6px 22px rgba(168, 20, 46, 0.22), inset 0 1px 0 rgba(242, 244, 255, 0.22);
+  background: rgba(28, 31, 80, 0.30) !important;
+  border-color: rgba(102, 115, 197, 0.78) !important;
+  box-shadow: 0 16px 38px rgba(60, 67, 148, 0.28), 0 6px 20px rgba(168, 20, 46, 0.22), inset 0 1px 0 rgba(242, 244, 255, 0.24);
 }
 
 .global-bg-overlay {
   background:
-    radial-gradient(circle at 22% 28%, rgba(60, 67, 148, 0.16) 0%, transparent 50%),
-    radial-gradient(circle at 80% 20%, rgba(168, 20, 46, 0.16) 0%, transparent 52%),
-    linear-gradient(180deg, rgba(4, 1, 6, 0.45) 0%, rgba(8, 9, 26, 0.68) 100%) !important;
+    radial-gradient(circle at 22% 28%, rgba(60, 67, 148, 0.12) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(168, 20, 46, 0.12) 0%, transparent 52%),
+    linear-gradient(180deg, rgba(4, 1, 6, 0.22) 0%, rgba(8, 9, 26, 0.42) 100%) !important;
 }
 
 .col-head-icon,
 .edu-icon,
 .skill-card-icon {
-  background: linear-gradient(135deg, rgba(60, 67, 148, 0.68), rgba(168, 20, 46, 0.58)) !important;
-  border: 1px solid rgba(102, 115, 197, 0.45);
-  box-shadow: 0 6px 18px rgba(60, 67, 148, 0.35);
+  background: linear-gradient(135deg, rgba(60, 67, 148, 0.52), rgba(168, 20, 46, 0.45)) !important;
+  border: 1px solid rgba(102, 115, 197, 0.48);
+  box-shadow: 0 6px 18px rgba(60, 67, 148, 0.3);
 }
 
 .edu-badge,
 .cert-tag,
 .col-counter-pill,
 .work-period-badge {
-  background: linear-gradient(135deg, rgba(60, 67, 148, 0.42), rgba(168, 20, 46, 0.42)) !important;
+  background: linear-gradient(135deg, rgba(60, 67, 148, 0.30), rgba(168, 20, 46, 0.30)) !important;
   border: 1px solid rgba(102, 115, 197, 0.48) !important;
   color: var(--astral) !important;
-  backdrop-filter: blur(8px);
+  backdrop-filter: blur(6px);
 }
 
 .edu-btn,
@@ -3222,11 +3222,12 @@ textarea.form-control {
 .gh-year-btn,
 .work-chip,
 .w-tag,
-.portfolio-tags span {
-  background: rgba(8, 9, 26, 0.48) !important;
+.portfolio-tags span,
+.work-logo-badge {
+  background: rgba(8, 9, 26, 0.24) !important;
   border-color: rgba(102, 115, 197, 0.38) !important;
   color: var(--astral) !important;
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(6px);
 }
 
 .edu-btn:hover,
@@ -3236,16 +3237,17 @@ textarea.form-control {
 .sidebar-btn-secondary:hover,
 .skills-tab-btn.active,
 .gh-year-btn.active {
-  background: linear-gradient(135deg, rgba(60, 67, 148, 0.72), rgba(168, 20, 46, 0.72)) !important;
-  border-color: rgba(242, 244, 255, 0.45) !important;
+  background: linear-gradient(135deg, rgba(60, 67, 148, 0.62), rgba(168, 20, 46, 0.62)) !important;
+  border-color: rgba(242, 244, 255, 0.48) !important;
   color: var(--astral) !important;
 }
 
-.form-control {
-  background: rgba(8, 9, 26, 0.5) !important;
+.form-control,
+.footer {
+  background: rgba(8, 9, 26, 0.26) !important;
   border-color: rgba(102, 115, 197, 0.35) !important;
   color: var(--astral) !important;
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(8px);
 }
 
 .portfolio-card {

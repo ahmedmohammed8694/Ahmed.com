@@ -3096,13 +3096,13 @@ textarea.form-control {
 
 #hero.hero.section {
   background:
-    linear-gradient(90deg, rgba(4, 1, 6, 0.90) 0%, rgba(8, 9, 26, 0.42) 44%, rgba(4, 1, 6, 0.08) 100%),
-    url('assets/fantasy-theme/scene-01-final-embrace.jpg') right center / cover no-repeat,
+    linear-gradient(90deg, rgba(4, 1, 6, 0.72) 0%, rgba(8, 9, 26, 0.52) 48%, rgba(4, 1, 6, 0.35) 100%),
+    url('assets/fantasy-theme/hero-embrace-flipped.jpg') left center / cover no-repeat,
     var(--void) !important;
 }
 
 #hero.hero.section:after {
-  display: none;
+  display: block;
 }
 
 .header {

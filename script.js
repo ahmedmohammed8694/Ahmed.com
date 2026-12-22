@@ -374,9 +374,17 @@ function initImageModal() {
 /* 10. Dynamic Random Panoramic Backgrounds from Images Collection */
 function initDynamicBackgrounds() {
   const bgGallery = [
-    { src: 'assets/fantasy/hero-arcane-bg.jpg', name: 'Dual-Flame Void' },
-    { src: 'assets/fantasy/bg-sky.jpg', name: 'Celestial Arcane Sky' },
-    { src: 'assets/fantasy/bg-forest.jpg', name: 'Enchanted Twilight Forest' }
+    { src: 'assets/fantasy-theme/scene-01-final-embrace.jpg', name: 'Final Embrace' },
+    { src: 'assets/fantasy-theme/scene-02-broken-wings.jpg', name: 'Broken Wings Across the Void' },
+    { src: 'assets/fantasy-theme/scene-03-broken-love.jpg', name: 'Crimson & Cobalt Wings' },
+    { src: 'assets/fantasy-theme/scene-04-falling-feather.jpg', name: 'Falling Feather, Fading Halo' },
+    { src: 'assets/fantasy-theme/scene-05-angel-reaching.jpg', name: 'Angel Reaching, Devil Sinking' },
+    { src: 'assets/fantasy-theme/scene-06-red-thread.jpg', name: 'Bound by Red Thread' },
+    { src: 'assets/fantasy-theme/scene-07-snapped-thread.jpg', name: 'Snapped Thread Beneath Wings' },
+    { src: 'assets/fantasy-theme/scene-08-distant-angel.jpg', name: 'Falling Devil, Distant Angel' },
+    { src: 'assets/fantasy-theme/scene-09-angel-above.jpg', name: 'Angel Above Falling Devil' },
+    { src: 'assets/fantasy-theme/scene-10-inverted-kiss.jpg', name: 'Inverted Kiss' },
+    { src: 'assets/fantasy-theme/scene-11-falling-devil-wings.jpg', name: 'Beneath Angel Wings' }
   ];
 
   const slider = document.getElementById('global-bg-slider') || document.getElementById('hero-bg-slider');

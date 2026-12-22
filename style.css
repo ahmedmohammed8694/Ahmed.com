@@ -8,15 +8,15 @@
   --heading-font: "Cinzel", Georgia, "Times New Roman", serif;
   --nav-font: "Plus Jakarta Sans", system-ui, sans-serif;
 
-  /* Dark Arcane Dual-Flame Fantasy Palette */
-  --void: #05050A;
-  --obsidian: #0B0D18;
-  --sapphire: #2563EB;
-  --arcane-glow: #38BDF8;
-  --crimson: #D90429;
-  --crimson-deep: #8B0D1A;
-  --astral: #F4F6FF;
-  --starlight: #B4BDD6;
+  /* Extracted Angel & Devil Fantasy Palette */
+  --void: #040106;
+  --obsidian: #08091A;
+  --sapphire: #3C4394;
+  --arcane-glow: #6673C5;
+  --crimson: #A8142E;
+  --crimson-deep: #1A1234;
+  --astral: #F2F4FF;
+  --starlight: #C9CEF2;
 
   --black: var(--void);
   --offwhite: var(--astral);
@@ -3096,13 +3096,23 @@ textarea.form-control {
 
 #hero.hero.section {
   background:
-    linear-gradient(90deg, rgba(5, 5, 10, 0.88) 0%, rgba(5, 5, 10, 0.42) 48%, rgba(5, 5, 10, 0.12) 100%) !important;
+    linear-gradient(90deg, rgba(4, 1, 6, 0.90) 0%, rgba(8, 9, 26, 0.42) 44%, rgba(4, 1, 6, 0.08) 100%),
+    url('assets/fantasy-theme/scene-01-final-embrace.jpg') right center / cover no-repeat,
+    var(--void) !important;
 }
 
-.header {
+#hero.hero.section:after {
+  display: none;
+}
+
+.header,
+.header.sidebar-bg-alt {
+  background:
+    linear-gradient(180deg, rgba(8, 9, 26, 0.72) 0%, rgba(4, 1, 6, 0.88) 100%),
+    url('assets/fantasy-theme/sidebar-spark-void.jpg') center center / cover no-repeat !important;
   background-color: var(--obsidian);
-  border-right: 1px solid rgba(37, 99, 235, 0.35);
-  box-shadow: 4px 0 32px rgba(5, 5, 10, 0.9), 1px 0 18px rgba(37, 99, 235, 0.18);
+  border-right: 1px solid rgba(102, 115, 197, 0.35);
+  box-shadow: 4px 0 32px rgba(4, 1, 6, 0.9), 1px 0 18px rgba(60, 67, 148, 0.25);
 }
 
 #navmenu a.active {
